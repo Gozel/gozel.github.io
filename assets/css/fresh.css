@@ -2766,3 +2766,89 @@ body.fresh .tt-demo {
 		color: var(--fg-primary);
 		white-space: nowrap;
 	}
+
+/* "Learn more" link at the bottom of a workshop format card (Innovation page) */
+body.fresh .rp-format .fh-more-link {
+	display: inline-block;
+	margin-top: 1em;
+	white-space: normal;
+}
+
+/* Three-tier pyramid in a Think Tank piece (_includes/tt/pyramid.html): each tier's top edge
+   matches the bottom edge of the tier above, so together they form one pyramid */
+body.fresh .tt-pyramid {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+	margin: 2em 0;
+}
+
+	body.fresh .tt-pyr {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		text-align: center;
+		padding: 1.1em var(--pad);
+		clip-path: polygon(var(--slant) 0, calc(100% - var(--slant)) 0, 100% 100%, 0 100%);
+		line-height: 1.45;
+	}
+
+		body.fresh .tt-pyr strong {
+			font-family: var(--fg-display);
+			font-size: 1.05em;
+			margin-bottom: 0.2em;
+		}
+
+		body.fresh .tt-pyr span {
+			font-size: 0.88em;
+		}
+
+	/* widths 66% / 83% / 100%: every tier narrows by 8.5% of the full width on each side */
+	body.fresh .tt-pyr-3 {
+		width: 66%;
+		--slant: 12.9%;
+		--pad: 14%;
+		background: var(--fg-ink);
+		color: #E8EFE6;
+	}
+
+		body.fresh .tt-pyr-3 strong {
+			color: var(--fg-bright);
+		}
+
+	body.fresh .tt-pyr-2 {
+		width: 83%;
+		--slant: 10.2%;
+		--pad: 12%;
+		background: var(--fg-primary);
+		color: #FFFFFF;
+	}
+
+		body.fresh .tt-pyr-2 strong {
+			color: #FFFFFF;
+		}
+
+	body.fresh .tt-pyr-1 {
+		width: 100%;
+		--slant: 8.5%;
+		--pad: 10%;
+		background: var(--fg-tint);
+		color: var(--fg-ink);
+	}
+
+		body.fresh .tt-pyr-1 strong {
+			color: var(--fg-primary);
+		}
+
+/* phones: too narrow for slanted text, so plain stacked bars that still widen towards the base */
+@media screen and (max-width: 736px) {
+	body.fresh .tt-pyr {
+		clip-path: none;
+		padding: 0.9em 1em;
+		border-radius: 10px;
+	}
+
+	body.fresh .tt-pyr-3 { width: 76%; }
+	body.fresh .tt-pyr-2 { width: 88%; }
+}

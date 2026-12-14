@@ -1,0 +1,9 @@
+{%- comment -%}
+	Three-tier pyramid, e.g. service layers that build on each other (layer 1 = the broad base).
+	{% include tt/pyramid.html l1name="Layer 1: Maps" l1text="…" l2name="…" l2text="…" l3name="…" l3text="…" %}
+{%- endcomment -%}
+<div class="tt-pyramid" role="list">
+	<div class="tt-pyr tt-pyr-3" role="listitem"><strong>{{ include.l3name }}</strong><span>{{ include.l3text }}</span></div>
+	<div class="tt-pyr tt-pyr-2" role="listitem"><strong>{{ include.l2name }}</strong><span>{{ include.l2text }}</span></div>
+	<div class="tt-pyr tt-pyr-1" role="listitem"><strong>{{ include.l1name }}</strong><span>{{ include.l1text }}</span></div>
+</div>

@@ -26,7 +26,7 @@ nav: services
 			<!-- Main -->
 				<section id="main" class="rp-page">
 
-					<!-- 1. THREE WORKSHOP FORMATS  |  names/descriptions: innovation > what, how, who (+ …answers); details: innovationpage > f1… f3… -->
+					<!-- 1. THREE WORKSHOP FORMATS (Sustainable Value Proposition, Futures Thinking Labs, Custom Workshops)  |  names/descriptions: innovation > what, how, who (+ …answers); details: innovationpage > f1… f3… -->
 					<section class="fh-section">
 						<div class="fh-wrap">
 							<div class="fh-section-head">
@@ -43,6 +43,7 @@ nav: services
 										<dt class="ip-sizelabel">{{ t.innovationpage.sizelabel | default: en.innovationpage.sizelabel }}</dt><dd id="ip-f1size">{{ t.innovationpage.f1size | default: en.innovationpage.f1size }}</dd>
 										<dt class="ip-getlabel">{{ t.innovationpage.getlabel | default: en.innovationpage.getlabel }}</dt><dd id="ip-f1get">{{ t.innovationpage.f1get | default: en.innovationpage.f1get }}</dd>
 									</dl>
+									<a class="fh-more-link" href="/think-tank/sustainable-value-proposition/{{ lang }}/" id="ip-svplink">{{ t.innovationpage.svplink | default: en.innovationpage.svplink }} &rarr;</a>
 								</article>
 								<article class="fh-card rp-format">
 									<h3 id="innovation-how">{{ t.innovation.how | default: en.innovation.how }}</h3>
@@ -69,8 +70,45 @@ nav: services
 						</div>
 					</section>
 
-					<!-- 3. WHAT A DESIGN SPRINT LOOKS LIKE  |  innovationpage > d1name/d1text … d5name/d5text -->
+					<!-- 2. HOW IT WORKS  |  innovationpage > s1name/s1text … s3name/s3text -->
 					<section class="fh-section">
+						<div class="fh-wrap">
+							<div class="fh-section-head">
+								<p class="fh-eyebrow" id="ip-processeyebrow">{{ t.innovationpage.processeyebrow | default: en.innovationpage.processeyebrow }}</p>
+								<h2 class="fh-h2" id="ip-processtitle">{{ t.innovationpage.processtitle | default: en.innovationpage.processtitle }}</h2>
+							</div>
+							<ol class="rp-steps rp-steps-3">
+								<li class="rp-step">
+									<span class="rp-step-num">1</span>
+									<h3 id="ip-s1name">{{ t.innovationpage.s1name | default: en.innovationpage.s1name }}</h3>
+									<p id="ip-s1text">{{ t.innovationpage.s1text | default: en.innovationpage.s1text }}</p>
+								</li>
+								<li class="rp-step">
+									<span class="rp-step-num">2</span>
+									<h3 id="ip-s2name">{{ t.innovationpage.s2name | default: en.innovationpage.s2name }}</h3>
+									<p id="ip-s2text">{{ t.innovationpage.s2text | default: en.innovationpage.s2text }}</p>
+								</li>
+								<li class="rp-step">
+									<span class="rp-step-num">3</span>
+									<h3 id="ip-s3name">{{ t.innovationpage.s3name | default: en.innovationpage.s3name }}</h3>
+									<p id="ip-s3text">{{ t.innovationpage.s3text | default: en.innovationpage.s3text }}</p>
+								</li>
+							</ol>
+						</div>
+					</section>
+
+					<!-- 3. OUTCOMES  |  innovation > outcomes, outcomesanswers -->
+					<section class="fh-section">
+						<div class="fh-wrap">
+							<div class="fh-section-head">
+								<p class="fh-eyebrow" id="innovation-outcomes">{{ t.innovation.outcomes | default: en.innovation.outcomes }}</p>
+							</div>
+							<div class="rp-outcomes-html" id="innovation-outcomesanswers">{{ t.innovation.outcomesanswers | default: en.innovation.outcomesanswers }}</div>
+						</div>
+					</section>
+
+					<!-- 4. WE ALSO OFFER DESIGN SPRINTS (five days)  |  innovationpage > d1name/d1text … d5name/d5text -->
+					<section class="fh-section" id="design-sprints">
 						<div class="fh-wrap">
 							<div class="fh-section-head">
 								<p class="fh-eyebrow" id="ip-sprinteyebrow">{{ t.innovationpage.sprinteyebrow | default: en.innovationpage.sprinteyebrow }}</p>
@@ -106,7 +144,7 @@ nav: services
 						</div>
 					</section>
 
-					<!-- 4. BUILT ON OUR METHOD  |  approach > problemtitle, step1… step3 (title, text) -->
+					<!-- 5. BUILT ON OUR METHOD  |  approach > problemtitle, step1… step3 (title, text) -->
 					<section class="fh-section">
 						<div class="fh-wrap">
 							<div class="fh-section-head">
@@ -134,55 +172,11 @@ nav: services
 						</div>
 					</section>
 
-					<!-- 5. HOW IT WORKS  |  innovationpage > s1name/s1text … s3name/s3text -->
-					<section class="fh-section">
-						<div class="fh-wrap">
-							<div class="fh-section-head">
-								<p class="fh-eyebrow" id="ip-processeyebrow">{{ t.innovationpage.processeyebrow | default: en.innovationpage.processeyebrow }}</p>
-								<h2 class="fh-h2" id="ip-processtitle">{{ t.innovationpage.processtitle | default: en.innovationpage.processtitle }}</h2>
-							</div>
-							<ol class="rp-steps rp-steps-3">
-								<li class="rp-step">
-									<span class="rp-step-num">1</span>
-									<h3 id="ip-s1name">{{ t.innovationpage.s1name | default: en.innovationpage.s1name }}</h3>
-									<p id="ip-s1text">{{ t.innovationpage.s1text | default: en.innovationpage.s1text }}</p>
-								</li>
-								<li class="rp-step">
-									<span class="rp-step-num">2</span>
-									<h3 id="ip-s2name">{{ t.innovationpage.s2name | default: en.innovationpage.s2name }}</h3>
-									<p id="ip-s2text">{{ t.innovationpage.s2text | default: en.innovationpage.s2text }}</p>
-								</li>
-								<li class="rp-step">
-									<span class="rp-step-num">3</span>
-									<h3 id="ip-s3name">{{ t.innovationpage.s3name | default: en.innovationpage.s3name }}</h3>
-									<p id="ip-s3text">{{ t.innovationpage.s3text | default: en.innovationpage.s3text }}</p>
-								</li>
-							</ol>
-						</div>
-					</section>
-
-					<!-- 6. OUTCOMES  |  innovation > outcomes, outcomesanswers -->
-					<section class="fh-section">
-						<div class="fh-wrap">
-							<div class="fh-section-head">
-								<p class="fh-eyebrow" id="innovation-outcomes">{{ t.innovation.outcomes | default: en.innovation.outcomes }}</p>
-							</div>
-							<div class="rp-outcomes-html" id="innovation-outcomesanswers">{{ t.innovation.outcomesanswers | default: en.innovation.outcomesanswers }}</div>
-						</div>
-					</section>
-
-					<!-- 7. EVIDENCE  |  innovationpage > case1…, c1… c3, quote; -->
+					<!-- 6. EVIDENCE  |  innovationpage > proofeyebrow, c1… c3 -->
 					<section class="fh-section">
 						<div class="fh-wrap">
 							<div class="fh-section-head">
 								<p class="fh-eyebrow" id="ip-proofeyebrow">{{ t.innovationpage.proofeyebrow | default: en.innovationpage.proofeyebrow }}</p>
-								<h2 class="fh-h2" id="ip-prooftitle">{{ t.innovationpage.prooftitle | default: en.innovationpage.prooftitle }}</h2>
-							</div>
-							<div class="fh-grid fh-grid-2">
-								<article class="fh-card rp-case">
-									<h3 id="ip-case1name">{{ t.innovationpage.case1name | default: en.innovationpage.case1name }}</h3>
-									<p id="ip-case1text">{{ t.innovationpage.case1text | default: en.innovationpage.case1text }}</p>
-								</article>
 							</div>
 							<div class="rp-creds">
 								<div class="rp-cred"><p class="rp-cred-num" id="ip-c1num">{{ t.innovationpage.c1num | default: en.innovationpage.c1num }}</p><p id="ip-c1">{{ t.innovationpage.c1 | default: en.innovationpage.c1 }}</p></div>
@@ -193,7 +187,7 @@ nav: services
 						</div>
 					</section>
 
-					<!-- 8. TOOLKITS WE RECOMMEND  |  innovationpage > k1… k4… (links are set here in the HTML) -->
+					<!-- 7. TOOLKITS WE RECOMMEND  |  innovationpage > k1… k4… (links are set here in the HTML) -->
 					<section class="fh-section">
 						<div class="fh-wrap">
 							<div class="fh-section-head">
@@ -235,7 +229,7 @@ nav: services
 						</div>
 					</section>
 
-					<!-- 9. FAQ  |  innovationpage > faq1q/faq1a … faq5q/faq5a -->
+					<!-- 8. FAQ  |  innovationpage > faq1q/faq1a … faq5q/faq5a -->
 					<section class="fh-section">
 						<div class="fh-wrap">
 							<div class="fh-section-head">
@@ -267,7 +261,7 @@ nav: services
 						</div>
 					</section>
 
-					<!-- 10. CROSS-LINKS + CALL TO ACTION  |  innovationpage > crosslinks; innovation > contact, more -->
+					<!-- 9. CROSS-LINKS + CALL TO ACTION  |  innovationpage > crosslinks; innovation > contact, more -->
 					<section class="fh-section">
 						<div class="fh-wrap">
 							<p class="rp-crosslinks" id="ip-crosslinks">{{ t.innovationpage.crosslinks | default: en.innovationpage.crosslinks }}</p>

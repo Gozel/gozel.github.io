@@ -148,28 +148,28 @@ clusters:
       fr: Des modèles éprouvés pour gagner de l’argent tout en créant de la valeur écologique et sociale.
       de: Bewährte Muster, um Geld zu verdienen und dabei ökologischen und sozialen Mehrwert zu schaffen.
     items:
-      - name: Sustainable Value Proposition Builder
-        url: think-tank/sustainable-value-proposition-builder/
+      - name: Sustainable Value Proposition
+        url: think-tank/sustainable-value-proposition/
         own: true
         free: false
-        kind: tool
+        kind: method
         featured:
           eyebrow:
-            en: "Our interactive tool"
-            fr: "Notre outil interactif"
-            de: "Unser interaktives Tool"
+            en: "Our methodology"
+            fr: "Notre méthodologie"
+            de: "Unsere Methodik"
           text:
-            en: "Map everyone a business depends on and affects, profile each stakeholder and compare win-win concepts side by side. See it in action with a coal mine that needs a new revenue stream."
-            fr: "Cartographiez toutes les parties dont une entreprise dépend et qu’elle affecte, dressez le profil de chacune et comparez des concepts gagnant-gagnant côte à côte. Découvrez-le en action avec une mine de charbon en quête d’une nouvelle source de revenus."
-            de: "Kartieren Sie alle, von denen ein Unternehmen abhängt und die es beeinflusst, erstellen Sie für jeden ein Profil und vergleichen Sie Win-win-Konzepte direkt miteinander. Erleben Sie es am Beispiel eines Kohlebergwerks, das eine neue Einnahmequelle braucht."
+            en: "Value propositions that work for customers, the business, the community and the living world, based on current research and sustainability regulations. In three service layers: quick maps, an assessment of your organisation, or a workshop with your team."
+            fr: "Des propositions de valeur qui fonctionnent pour les clients, l’entreprise, la communauté et le monde vivant, fondées sur la recherche actuelle et les réglementations en matière de durabilité. En trois niveaux de service : des cartes rapides, un diagnostic de votre organisation ou un atelier avec votre équipe."
+            de: "Wertversprechen, die für Kund:innen, das Unternehmen, die Gemeinschaft und die belebte Welt funktionieren – auf Basis aktueller Forschung und der geltenden Nachhaltigkeitsvorschriften. In drei Servicestufen: schnelle Karten, eine Analyse Ihrer Organisation oder ein Workshop mit Ihrem Team."
           action:
-            en: "See how it works"
-            fr: "Voir comment ça marche"
-            de: "So funktioniert es"
-        image: think-tank/images/sustainable-value-proposition-builder/card.jpg   # same proportions as the toolkit image
-        en: Our interactive tool for designing value propositions that work for customers, the business, the community and the living world, from stakeholder map to compared win-win concepts.
-        fr: Notre outil interactif pour concevoir des propositions de valeur qui fonctionnent pour les clients, l’entreprise, la communauté et le monde vivant, de la cartographie des parties prenantes à la comparaison de concepts gagnant-gagnant.
-        de: Unser interaktives Tool, um Wertversprechen zu gestalten, die für Kund:innen, das Unternehmen, die Gemeinschaft und die belebte Welt funktionieren – von der Stakeholder-Karte bis zum Vergleich von Win-win-Konzepten.
+            en: "See sample maps"
+            fr: "Voir des exemples de cartes"
+            de: "Beispielkarten ansehen"
+        image: think-tank/images/sustainable-value-proposition/card.jpg   # same proportions as the toolkit image
+        en: Our methodology for sustainable value propositions, in three service layers, from quick maps to a team workshop.
+        fr: Notre méthodologie pour des propositions de valeur durables, en trois niveaux de service, des cartes rapides à l’atelier d’équipe.
+        de: Unsere Methodik für nachhaltige Wertversprechen, in drei Servicestufen, von schnellen Karten bis zum Team-Workshop.
       - name: Sustainable Business Model Design
         url: https://www.sustainablebusiness.design/
         free: true
