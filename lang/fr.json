@@ -36,16 +36,15 @@
     "q4": "Qui devons-nous réunir pour y parvenir ?",
     "successtitle4": "Meilleurs soins, moins d'émissions",
     "successstory4": "Grâce à une étroite collaboration entre un cabinet ophtalmologique en zone rurale et un prestataire local de mobilité, nous avons mis en place un service de navette hebdomadaire. Celui-ci facilite l’accès des personnes âgées aux soins ophtalmologiques et réduit les émissions liées à leurs déplacements, le tout sans aucun investissement dans de nouvelles infrastructures.",
-    "badge": "Conseil en innovation durable · Strasbourg",
     "stat": "des dirigeants jugent la durabilité essentielle pour leur entreprise, mais la plupart peinent à en tirer de la valeur.",
     "statsource": "Capgemini Research Institute, A World in Balance, 2022.",
     "trusted": "Ils nous font confiance",
     "ttheading": "Des idées pour des futurs qui valent la peine d’être construits",
     "ttall": "Toutes les publications",
-    "title": "Transformez la durabilité<br>en votre prochain <br><b style='font-weight: 700; color: #cdd64aff;'>avantage concurrentiel</b>",
-    "subtitle": "La durabilité est l’un des prismes les plus sous-exploités de l’innovation. Chez Shakeri <i>et al</i>., nous l’utilisons pour aider les organisations à repérer les besoins non satisfaits et à les transformer en produits, services et technologies novateurs que les gens désirent, que les marchés récompensent et que l’avenir exige.",
+    "title": "Trouvez des opportunités.<br><b>Créez de la valeur partagée.</b>",
+    "subtitle": "Transformez les besoins négligés de tout votre écosystème d’affaires en <b>nouveaux produits, services et modèles d’affaires</b>.",
     "more1": "Réserver un entretien découverte",
-    "more2": "Découvrir notre méthode",
+    "more2": "Voir nos services",
     "divider": "RÉUSSITES",
     "successtitle1": "Des courses alimentaires plus durables",
     "successstory1": "Nous avons transformé des données complexes sur l'empreinte carbone en un outil numérique rendant la durabilité accessible et compréhensible pour les consommateurs. Présenté à la COP26 et lors de la Global Conference for Safety Regulation and Sustainability. Aujourd'hui utilisé par Tesco, Morrisons et la Food Standards Agency du Royaume-Uni.",
@@ -53,16 +52,24 @@
     "successstory2": "Nous avons transformé un besoin simple — emprunter une perceuse plutôt que d'en acheter une — en La Trucothèque, un écosystème de services circulaires co-conçu avec ..., les bibliothèques locales, des entreprises, des étudiants et des citoyens. En cours de déploiement à Strasbourg, le projet montre comment notre <a href='approach'>Méthode d'Innovation Durable</a> crée de la valeur partagée grâce à une innovation fondée sur les synergies.",
     "successtitle3": "Indépendance énergétique",
     "successstory3": "Nous avons aidé une start-up à transformer l'énergie renouvelable locale en une ressource partagée par la communauté. Elle permet aux voisins de partager l'électricité solaire produite localement, réduisant les coûts énergétiques, renforçant l'indépendance énergétique et développant des communautés plus solides et plus résilientes. Le projet est actuellement en phase de test du MVP.",
-    "offereyebrow": "Notre offre",
-    "offertext": "Apportez-nous un défi de durabilité que votre organisation peine à transformer en opportunité, et bénéficiez d’une <b>séance de sparring en innovation durable</b> de 30 minutes, gratuite.",
-    "offerlink": "En savoir plus"
+    "starteyebrow": "Pour commencer",
+    "starttitle": "Commencez petit, allez aussi loin que nécessaire",
+    "start1name": "Séance de sparring gratuite",
+    "start1text": "30 minutes sur un défi de durabilité que votre organisation peine à transformer en opportunité.",
+    "start1link": "Réserver votre séance",
+    "start2name": "Cartes de proposition de valeur durable",
+    "start2text": "Des cartes des parties prenantes et des concepts pour votre défi, avec une vérification des principales hypothèses.",
+    "start2link": "Voir des exemples de cartes",
+    "start3name": "Atelier ou design sprint",
+    "start3text": "Développez et testez des solutions avec votre équipe, d’un atelier d’une journée à un design sprint de cinq jours.",
+    "start3link": "Voir les formats d’ateliers"
   },
   "hero": {
     "title": "La durabilité n'est pas le problème.<br style='line-height:1.75em;'><b style='font-weight: 700; color: #cdd64aff;'>Le véritable défi est d'en faire un moteur d'innovation.</b>",
     "subtitle": "<br>Les entreprises savent que la durabilité est essentielle. Ce qui leur manque, c'est la capacité à en créer de la valeur. <ul><li>Quelles sont les véritables opportunités&nbsp;?</li><li>Comment garder une longueur d'avance sur la réglementation&nbsp;?</li><li>Comment concevoir des solutions que les personnes choisissent réellement&nbsp;?</li><li>Comment réunir les bons partenaires pour concrétiser ces ambitions&nbsp;?</li></ul></b><b style='font-weight: 700;'>C'est là que nous intervenons.</b>"
   },
   "whatIdo": {
-    "title": "Notre philosophie — votre avantage concurrentiel",
+    "title": "Les questions auxquelles nous vous aidons à répondre",
     "subtitle": "Personnes, planète et prospérité",
     "subtitle1": "Personnes",
     "text1": "Des produits, services et modèles économiques qui répondent à de vrais besoins humains, améliorent les expériences et créent de la valeur sociale.",
@@ -84,14 +91,15 @@
     "subtitle": "Votre partenaire d’innovation pour un avenir durable",
     "text": "Nous proposons une gamme de services allant du <b style='font-weight: 700;'>conseil sur mesure</b> aux <b style='font-weight: 700;'>ateliers d'innovation</b> et aux <b style='font-weight: 700;'>formations</b>. Nous intervenons sur site dans l'<b style='font-weight: 700;'>Eurométropole de Strasbourg</b> et accompagnons également des clients partout dans le monde à distance. Nos services sont proposés en <b style='font-weight: 700;'>français</b>, <b style='font-weight: 700;'>anglais</b> et <b style='font-weight: 700;'>allemand</b>.",
     "subtitle1": "Conseil",
-    "text1": "Selon vos défis, nous définissons votre problème, priorisons ce qui compte et développons ensemble des solutions concrètes. <a href='services-consultancy'><i class='fas fa-arrow-circle-right'></i></a>",
+    "text1": "De l’ambition durable à une stratégie qui fonctionne : nous définissons le problème avec vous, fixons les priorités et développons des solutions concrètes.",
     "subtitle2": "Ateliers d'innovation",
-    "text2": "Découvrez de nouvelles opportunités et concevez ce que les personnes souhaitent réellement et ce dont l'avenir a besoin. <a href='services-innovation'><i class='fas fa-arrow-circle-right'></i></a>",
+    "text2": "Propositions de valeur durables, design sprints et laboratoires de prospective : repartez avec des cartes des parties prenantes, des idées testées et des concepts gagnant-gagnant.",
     "subtitle3": "Recherche centrée sur l'humain",
-    "text3": "Comprenez les besoins, les motivations et les comportements des parties prenantes afin de concevoir des solutions réellement adoptées. <a href='services-research'><i class='fas fa-arrow-circle-right'></i></a>",
+    "text3": "Des données sur ce dont vos clients et parties prenantes ont besoin et sur les raisons de leurs comportements, pour concevoir des solutions réellement adoptées.",
     "subtitle4": "Formation & enseignement",
-    "text4": "Conférences, formation des dirigeants, enseignement universitaire et formations professionnelles. <a href='services-education'><i class='fas fa-arrow-circle-right'></i></a>",
-    "more": "Échangeons"
+    "text4": "Conférences, formation des dirigeants et formations qui rendent la durabilité et la technologie claires et concrètes pour vos équipes.",
+    "more": "Échangeons",
+    "learnmore": "En savoir plus"
   },
   "ourapproach": {
     "title": "NOTRE APPROCHE",
@@ -112,7 +120,7 @@
     "text3": "Co-concevez des politiques et des services centrés sur les citoyens afin de renforcer les territoires et d'accélérer la transition écologique.",
     "more3": "En savoir plus",
     "subtitle4": "Universités & recherche",
-    "text4": "Transformer les résultats de la recherche en produits, services, politiques publiques et impacts concrets pour la société."
+    "text4": "Transformez vos recherches en produits, services, politiques publiques et impacts concrets pour la société, et publions les résultats ensemble."
   },
   "whyclientsworkwithus": {
     "title": "Pourquoi nos clients nous choisissent",

@@ -36,16 +36,15 @@
     "q4": "Wen müssen wir zusammenbringen, um es umzusetzen?",
     "successtitle4": "Bessere Versorgung, weniger Emissionen",
     "successstory4": "Durch eine enge Zusammenarbeit zwischen einer ländlichen Augenarztpraxis und einem lokalen Mobilitätsanbieter haben wir einen wöchentlichen Fahrservice eingerichtet. Dieser erleichtert älteren Menschen den Zugang zur augenärztlichen Versorgung und reduziert die verkehrsbedingten Emissionen – und das ganz ohne Investitionen in neue Infrastruktur.",
-    "badge": "Beratung für nachhaltige Innovation · Straßburg",
     "stat": "der Führungskräfte halten Nachhaltigkeit für entscheidend für ihr Unternehmen – doch den meisten fällt es schwer, daraus Wert zu schaffen.",
     "statsource": "Capgemini Research Institute, A World in Balance, 2022.",
     "trusted": "Die vertrauen uns",
     "ttheading": "Ideen für Zukünfte, die es wert sind, gebaut zu werden",
     "ttall": "Alle Beiträge",
-    "title": "Nachhaltigkeit zu Ihrem nächsten<br><b style='font-weight: 700; color: #cdd64aff;'>Wettbewerbsvorteil</b>",
-    "subtitle": "Nachhaltigkeit ist eine der am wenigsten genutzten Perspektiven für Innovation. Bei Shakeri <i>et al</i>. nutzen wir sie, um Organisationen dabei zu helfen, unerfüllte Bedürfnisse zu erkennen und daraus bahnbrechende Produkte, Dienstleistungen und Technologien zu machen, die Menschen wollen, Märkte belohnen und die Zukunft verlangt.",
+    "title": "Chancen finden.<br><b>Gemeinsamen Wert schaffen.</b>",
+    "subtitle": "Verwandeln Sie übersehene Bedürfnisse in Ihrem gesamten Geschäftsökosystem in <b>neue Produkte, Dienstleistungen und Geschäftsmodelle</b>.",
     "more1": "Kostenloses Erstgespräch buchen",
-    "more2": "Unsere Methodik entdecken",
+    "more2": "Unsere Leistungen ansehen",
     "divider": "ERFOLGSGESCHICHTEN",
     "successtitle1": "Nachhaltiges Einkaufen",
     "successstory1": "Wir haben komplexe CO₂-Daten in ein digitales Tool verwandelt, das Nachhaltigkeit für Verbraucher verständlich und nutzbar macht. Präsentiert auf der COP26 sowie auf der Global Conference for Safety Regulation and Sustainability. Heute wird es von Tesco, Morrisons und der britischen Food Standards Agency eingesetzt.",
@@ -53,16 +52,24 @@
     "successstory2": "Wir verwandelten ein einfaches Bedürfnis – einen Bohrer auszuleihen statt zu kaufen – in La Trucothèque, ein zirkuläres Dienstleistungsökosystem, das gemeinsam mit ..., Bibliotheken, Unternehmen, Studierenden und Bürgern entwickelt wurde. Das Projekt befindet sich auf dem Weg zur Einführung in Straßburg und zeigt, wie unsere <a href='approach'>Sustainable Innovation Method</a> durch synergieorientierte Innovation gemeinsamen Mehrwert schafft.",
     "successtitle3": "Energieunabhängigkeit",
     "successstory3": "Wir haben ein Start-up dabei unterstützt, lokal erzeugte erneuerbare Energie in ein gemeinschaftliches Gut zu verwandeln. Es ermöglicht Nachbar:innen, lokal erzeugten Solarstrom miteinander zu teilen – für niedrigere Energiekosten, mehr Energieunabhängigkeit und stärkere, widerstandsfähigere Gemeinden. Derzeit befindet sich das Projekt in der MVP-Testphase.",
-    "offereyebrow": "Unser Angebot",
-    "offertext": "Bringen Sie uns eine Nachhaltigkeitsherausforderung, die Ihre Organisation bisher nicht in eine Chance verwandeln konnte – und erhalten Sie eine kostenlose 30-minütige <b>Sparring-Session für nachhaltige Innovation</b>.",
-    "offerlink": "Mehr erfahren"
+  "starteyebrow": "So starten wir",
+  "starttitle": "Klein anfangen, so weit gehen wie nötig",
+  "start1name": "Kostenlose Sparring-Session",
+  "start1text": "30 Minuten zu einer Nachhaltigkeitsherausforderung, die Ihre Organisation bisher nicht in eine Chance verwandeln konnte.",
+  "start1link": "Session buchen",
+  "start2name": "Karten für nachhaltige Wertversprechen",
+  "start2text": "Stakeholder- und Konzeptkarten für Ihre Herausforderung, mit einem Faktencheck der wichtigsten Annahmen.",
+  "start2link": "Beispielkarten ansehen",
+  "start3name": "Workshop oder Design Sprint",
+  "start3text": "Entwickeln und testen Sie Lösungen mit Ihrem Team – vom eintägigen Workshop bis zum fünftägigen Design Sprint.",
+  "start3link": "Workshop-Formate ansehen"
   },
 "hero": {
   "title": "Nachhaltigkeit ist nicht das Problem.<br style='line-height:1.75em;'><b style='font-weight: 700; color: #cdd64aff;'>Die eigentliche Herausforderung besteht darin, daraus Innovation zu schaffen.</b>",
   "subtitle": "<br>Unternehmen wissen, dass Nachhaltigkeit wichtig ist. Die eigentliche Herausforderung besteht darin, daraus Mehrwert zu schaffen. <ul><li>Wo liegen die echten Chancen?</li><li>Wie bleiben wir regulatorischen Anforderungen einen Schritt voraus?</li><li>Wie entwickeln wir Lösungen, für die sich Menschen bewusst entscheiden?</li><li>Wie bringen wir die richtigen Partner zusammen, um sie Wirklichkeit werden zu lassen?</li></ul></b><b style='font-weight: 700;'>Genau dabei unterstützen wir Sie.</b>"
 },
 "whatIdo": {
-  "title": "Unsere Philosophie — Ihr Wettbewerbsvorteil",
+  "title": "Fragen, die wir mit Ihnen beantworten",
   "subtitle": "Menschen, Planet &amp; Wohlstand",
   "subtitle1": "Menschen",
   "text1": "Produkte, Dienstleistungen und Geschäftsmodelle, die auf echte menschliche Bedürfnisse eingehen, Erlebnisse verbessern und gesellschaftlichen Mehrwert schaffen.",
@@ -84,14 +91,15 @@
   "subtitle": "Ihr Innovationspartner für eine nachhaltige Zukunft",
   "text": "Von <b style='font-weight: 700;'>strategischer Beratung</b> über <b style='font-weight: 700;'>Innovationsworkshops</b> bis hin zu <b style='font-weight: 700;'>Weiterbildungen</b> unterstützen wir Organisationen dabei, Nachhaltigkeit in Innovation und Wettbewerbsvorteile zu verwandeln. Wir arbeiten vor Ort in der <b style='font-weight: 700;'>Eurometropolregion</b> sowie weltweit remote. Unsere Leistungen bieten wir auf <b style='font-weight: 700;'>Englisch</b>, <b style='font-weight: 700;'>Deutsch</b> und <b style='font-weight: 700;'>Französisch</b> an.",
   "subtitle1": "Beratung",
-  "text1": "Je nach Ihren Herausforderungen definieren wir Ihr Problem, priorisieren, was zählt, und entwickeln praxisnahe Lösungen – gemeinsam. <a href='services-consultancy'><i class='fas fa-arrow-circle-right'></i></a>",
+  "text1": "Vom Nachhaltigkeitsanspruch zur Strategie, die funktioniert: Wir definieren das Problem mit Ihnen, setzen Prioritäten und entwickeln praxisnahe Lösungen.",
   "subtitle2": "Innovations-workshops",
-  "text2": "Entdecken Sie neue Chancen und entwickeln Sie Lösungen, die Menschen wollen und die Zukunft braucht. <a href='services-innovation'><i class='fas fa-arrow-circle-right'></i></a>",
+  "text2": "Nachhaltige Wertversprechen, Design Sprints und Zukunftslabore: Sie gehen mit Stakeholder-Karten, getesteten Ideen und Win-win-Konzepten nach Hause.",
   "subtitle3": "Menschzentrierte Forschung",
-  "text3": "Verstehen Sie die Bedürfnisse, Motivationen und Verhaltensweisen Ihrer Stakeholder – und entwickeln Sie Lösungen, die Menschen wirklich annehmen. <a href='services-research'><i class='fas fa-arrow-circle-right'></i></a>",
+  "text3": "Belastbare Erkenntnisse darüber, was Ihre Kund:innen und Stakeholder brauchen und warum sie so handeln – für Lösungen, die Menschen wirklich nutzen.",
   "subtitle4": "Bildung & Weiterbildung",
-  "text4": "Keynotes, Executive Education, Hochschullehre und berufliche Weiterbildung. <a href='services-education'><i class='fas fa-arrow-circle-right'></i></a>",
-  "more": "Lassen Sie uns sprechen"
+  "text4": "Keynotes, Executive Education und Weiterbildungen, die Nachhaltigkeit und Technologie für Ihre Mitarbeitenden verständlich und umsetzbar machen.",
+  "more": "Lassen Sie uns sprechen",
+  "learnmore": "Mehr erfahren"
 },
 "ourapproach": {
   "title": "UNSER ANSATZ",
@@ -112,7 +120,7 @@
   "text3": "Entwickeln Sie gemeinsam mit Bürger:innen nutzerzentrierte Dienstleistungen und politische Maßnahmen, die den gesellschaftlichen Wandel beschleunigen.",
   "more3": "Mehr erfahren",
   "subtitle4": "Universitäten & Forschung",
-  "text4": "Wir veröffentlichen wissenschaftliche Erkenntnisse und übertragen Forschung in Produkte, Dienstleistungen, politische Maßnahmen und gesellschaftliche Wirkung."
+  "text4": "Übertragen Sie Ihre Forschung in Produkte, Dienstleistungen, politische Maßnahmen und gesellschaftliche Wirkung – und veröffentlichen Sie die Ergebnisse gemeinsam mit uns."
 },
 "whyclientsworkwithus": {
   "title": "WARUM KUNDEN MIT UNS ARBEITEN",

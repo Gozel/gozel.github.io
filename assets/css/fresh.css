@@ -388,6 +388,26 @@ body.fresh #banner #landing-subtitle {
 	max-width: 34em;
 }
 
+	/* the highlighted phrase in the subtitle (<b> in the language files): bold, darker text */
+	body.fresh #banner #landing-subtitle b {
+		font-weight: 600;
+		color: var(--fg-ink);
+	}
+
+/* Home hero: less space below the menu; text centred next to the photo
+   (the template adds a large top padding to the text column) */
+body.fresh #banner.fh-home-banner {
+	padding-top: 24px;
+}
+
+	body.fresh #banner.fh-home-banner header .row {
+		align-items: center;
+	}
+
+	body.fresh #banner.fh-home-banner .banner-text {
+		padding-top: 50px;
+	}
+
 .fh-actions {
 	display: flex;
 	flex-wrap: wrap;
@@ -471,20 +491,7 @@ body.fresh #banner #landing-subtitle {
 		color: #FFFFFF !important;
 	}
 
-/* ---------- Home: hero badge and statistic card ---------- */
-
-body.fresh #banner .fh-badge {
-	display: inline-block;
-	margin: 0;
-	color: var(--fg-primary) !important;
-	padding: 6px 14px;
-	border-radius: 999px;
-	background: var(--fg-tint);
-	color: var(--fg-primary);
-	font-size: 14px;
-	font-weight: 600;
-	letter-spacing: 0.02em;
-}
+/* ---------- Home: statistic card ---------- */
 
 .fh-hero-media {
 	position: relative;
@@ -2851,4 +2858,25 @@ body.fresh .tt-pyramid {
 
 	body.fresh .tt-pyr-3 { width: 76%; }
 	body.fresh .tt-pyr-2 { width: 88%; }
+}
+
+/* Home page: "Learn more" links under the service cards and the "Ways to start" steps */
+body.fresh .fh-card-pic,
+body.fresh .fh-start .rp-step {
+	display: flex;
+	flex-direction: column;
+}
+
+	/* the link sits at the bottom, so links of neighbouring cards line up */
+	body.fresh .fh-card-pic .fh-more-link,
+	body.fresh .fh-start .fh-more-link {
+		align-self: flex-start;
+		margin-top: auto;
+		padding-top: 0.75em;
+		white-space: normal;
+	}
+
+/* the hero's "See what we offer" button jumps here: stop below the sticky menu */
+body.fresh #waysIcanhelp {
+	scroll-margin-top: 80px;
 }

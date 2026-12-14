@@ -36,16 +36,15 @@
     "q4": "Who do we need to bring together to make it happen?",
     "successtitle4": "Better Healthcare, Lower Emissions",
     "successstory4": "We set up a weekly shuttle service through a close partnership between a rural eye clinic and a local mobility provider, improving older patients’ access to care and reducing travel emissions — all this without any investment in new infrastructure.",
-    "badge": "Sustainable innovation consultancy · Strasbourg",
     "stat": "of executives say sustainability is critical to their business, yet most struggle to turn it into value.",
     "statsource": "Capgemini Research Institute, A World in Balance, 2022.",
     "trusted": "Trusted by",
     "ttheading": "Ideas for futures worth building",
     "ttall": "All pieces",
-    "title": "Turn Sustainability<br>Into Your Next <br><b style='font-weight: 700; color: #cdd64aff;'>Competitive Advantage</b>",
-    "subtitle": "Sustainability is one of the most underused lenses for innovation. At Shakeri <i>et al</i>. we use it to help organisations spot unmet needs and turn them into breakthrough products, services, and technologies that people want, markets reward, and the future demands.",
+    "title": "Find opportunities.<br><b>Create shared value.</b>",
+    "subtitle": "Turn overlooked needs across your business ecosystem into <b>new products, services and business models</b>.",
     "more1": "Book a Discovery Call",
-    "more2": "See Our Methodology", 
+    "more2": "See What We Offer", 
     "divider": "SUCCESS STORIES",
     "successtitle1": "Sustainable Grocery Shopping",
     "successstory1": "We transformed complex carbon footprint data into a digital tool that made sustainability accessible and actionable for consumers. Presented at COP26 and at the Global Conference for Safety Regulation and Sustainability. Now used by Tesco, Morrisons, and the UK Food Standards Agency. ",
@@ -53,16 +52,24 @@
     "successstory2": "We transformed a simple need—borrowing a drill instead of buying one—into La Trucothèque, a circular service ecosystem co-designed with the ..., local libraries, businesses, students, and citizens. Taking its first steps towards launch across Strasbourg, the project shows how our <a href='approach'>Sustainable Innovation Method</a> creates shared value through synergy-oriented innovation.",
     "successtitle3": "Energy Independence",
     "successstory3": "We helped a start-up transform local renewable energy into a shared community asset. They enable neighbours to share locally generated solar electricity, creating lower energy costs, greater energy independence, and stronger, more resilient communities. Currently in the MVP testing phase.",
-    "offereyebrow": "Our offer",
-    "offertext": "Bring us one sustainability challenge your organisation is struggling to turn into an opportunity, and get a complimentary 30-minute <b>Sustainable Innovation Sparring Session</b>.",
-    "offerlink": "Find out more"
+    "starteyebrow": "Ways to start",
+    "starttitle": "Start small, go as far as you need",
+    "start1name": "Free sparring session",
+    "start1text": "30 minutes on one sustainability challenge your organisation is struggling to turn into an opportunity.",
+    "start1link": "Book your session",
+    "start2name": "Sustainable value proposition maps",
+    "start2text": "Stakeholder and concept maps for your challenge, with a fact check of the key assumptions.",
+    "start2link": "See sample maps",
+    "start3name": "Workshop or design sprint",
+    "start3text": "Develop and test solutions with your team, from a one-day workshop to a five-day design sprint.",
+    "start3link": "See workshop formats"
   },
   "hero": {
     "title": "Sustainability isn't the problem.<br style='line-height:1.75em;'><b style='font-weight: 700; color: #cdd64aff;'>The real challenge is turning it into innovation.</b>",
     "subtitle": "<br>Businesses know sustainability matters. What they struggle with is turning it into value. <ul><li>What are the real opportunities?</li><li>How do we stay ahead of regulation?</li><li>How do we create solutions people choose?</li><li>How do we align the right partners to make it happen?</li></ul></b><b style='font-weight: 700;'>That's where we come in.</b>"
   },
   "whatIdo": {
-    "title": "Our philosophy — your competitive advantage",
+    "title": "Questions we help you answer",
     "subtitle": "People, Planet, &amp; Prosperity",
     "subtitle1": "People",
     "text1": "Products, services and business models that respond to real human needs, improve experiences and create social value.",
@@ -84,14 +91,15 @@
     "subtitle": "Your innovation partner for a sustainable future",
     "text": "Offering a range of services from <b style='font-weight: 700;'>needs-specific consultancy</b> to <b style='font-weight: 700;'>workshops</b> and <b style='font-weight: 700;'>trainings</b>, I provide on-site support in the <b style='font-weight: 700;'>Eurometropole region</b> and remote solutions for clients worldwide. My services are in <b style='font-weight: 700;'>English</b>, <b style='font-weight: 700;'>German</b>, and <b style='font-weight: 700;'>French</b>.",
     "subtitle1": "Consultancy",
-    "text1": "Depending on your challenges, we can define your problem, prioritise what matters, and develop practical solutions - together. <a href='services-consultancy'><i class='fas fa-arrow-circle-right'></i></a>",
+    "text1": "From sustainability ambition to a strategy that works: we define the problem with you, set priorities and develop practical solutions.",
     "subtitle2": "Innovation Workshops",
-    "text2": "Discover opportunities and develop what people want and the future needs. <a href='services-innovation'><i class='fas fa-arrow-circle-right'></i></a>",
+    "text2": "Sustainable value propositions, design sprints and futures labs: leave with stakeholder maps, tested ideas and win-win concepts.",
     "subtitle3": "Human-Centred Research",
-    "text3": "Uncover stakeholder needs, motivations, and behaviours—helping you design solutions people genuinely adopt. <a href='services-research'><i class='fas fa-arrow-circle-right'></i></a>",
+    "text3": "Evidence on what your customers and stakeholders need and why they act as they do, so you build solutions people actually adopt.",
     "subtitle4": "Education & Training",
-    "text4": "Keynote talks, executive education, university lectures, and professional training. <a href='services-education'><i class='fas fa-arrow-circle-right'></i></a>",
-    "more": "Let's talk"
+    "text4": "Keynotes, executive education and training that make sustainability and technology clear and actionable for your people.",
+    "more": "Let's talk",
+    "learnmore": "Learn more"
   },
   "ourapproach": {
     "title": "OUR APPROACH",
@@ -112,7 +120,7 @@
     "text3": "Co-design citizen-centred policies and services that strengthen communities and accelerate the green transition.",
     "more3": "More",
     "subtitle4": "Universities & Research",
-    "text4": "Publish our findings and turn research into real-world products, services, policies, and societal impact."
+    "text4": "Turn your research into real-world products, services, policies and societal impact, and publish the findings together with us."
   },
   "whyclientsworkwithus": {
     "title": "Why clients work with us",

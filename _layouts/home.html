@@ -13,12 +13,11 @@ scripts: [think-tank.js]
 					<header>
 						<div class="row">
 							<div class="col-6 col-6-medium col-12-small banner-text">
-								<p class="fh-badge" id="landing-badge">{{ t.landing.badge | default: en.landing.badge }}</p>
 								<h1 id="landing-title">{{ t.landing.title | default: en.landing.title }}</h1>
 								<p id="landing-subtitle">{{ t.landing.subtitle | default: en.landing.subtitle }}</p>
 								<div class="fh-actions">
 									<a href="{% include site/url.html to='contact' %}" class="fh-btn fh-btn-primary" id="landing-more1">{{ t.landing.more1 | default: en.landing.more1 }}</a>
-									<a href="{% include site/url.html to='approach' %}" class="fh-btn fh-btn-ghost" id="landing-more2">{{ t.landing.more2 | default: en.landing.more2 }}</a>
+									<a href="#waysIcanhelp" class="fh-btn fh-btn-ghost" id="landing-more2">{{ t.landing.more2 | default: en.landing.more2 }}</a>
 								</div>
 							</div>
 							<div class="col-6 col-6-medium col-12-small fh-hero-media">
@@ -43,7 +42,68 @@ scripts: [think-tank.js]
 
 				<main class="fh-main">
 
-					<!-- Creating value that lasts -->
+					<!-- What we do: services, each with what clients get and a link to its page -->
+					<section class="fh-section" id="waysIcanhelp">
+						<div class="fh-wrap">
+							<div class="fh-section-head">
+								<p class="fh-eyebrow" id="waysIcanhelp-title">{{ t.waysIcanhelp.title | default: en.waysIcanhelp.title }}</p>
+								<h2 class="fh-h2" id="waysIcanhelp-subtitle">{{ t.waysIcanhelp.subtitle | default: en.waysIcanhelp.subtitle }}</h2>
+							</div>
+							<div class="fh-grid fh-grid-4">
+								<article class="fh-card fh-card-compact fh-card-pic">
+									<img src="/images/gallery/consultancy.webp" alt="" loading="lazy"/>
+									<h3 id="waysIcanhelp-subtitle1">{{ t.waysIcanhelp.subtitle1 | default: en.waysIcanhelp.subtitle1 }}</h3>
+									<p id="waysIcanhelp-text1">{{ t.waysIcanhelp.text1 | default: en.waysIcanhelp.text1 }}</p>
+									<a class="fh-more-link" href="{% include site/url.html to='services-consultancy' %}">{{ t.waysIcanhelp.learnmore | default: en.waysIcanhelp.learnmore }} &rarr;</a>
+								</article>
+								<article class="fh-card fh-card-compact fh-card-pic">
+									<img src="/images/gallery/innovation_workshop.webp" alt="" loading="lazy"/>
+									<h3 id="waysIcanhelp-subtitle2">{{ t.waysIcanhelp.subtitle2 | default: en.waysIcanhelp.subtitle2 }}</h3>
+									<p id="waysIcanhelp-text2">{{ t.waysIcanhelp.text2 | default: en.waysIcanhelp.text2 }}</p>
+									<a class="fh-more-link" href="{% include site/url.html to='services-innovation' %}">{{ t.waysIcanhelp.learnmore | default: en.waysIcanhelp.learnmore }} &rarr;</a>
+								</article>
+								<article class="fh-card fh-card-compact fh-card-pic">
+									<img src="/images/gallery/research.webp" alt="" loading="lazy"/>
+									<h3 id="waysIcanhelp-subtitle3">{{ t.waysIcanhelp.subtitle3 | default: en.waysIcanhelp.subtitle3 }}</h3>
+									<p id="waysIcanhelp-text3">{{ t.waysIcanhelp.text3 | default: en.waysIcanhelp.text3 }}</p>
+									<a class="fh-more-link" href="{% include site/url.html to='services-research' %}">{{ t.waysIcanhelp.learnmore | default: en.waysIcanhelp.learnmore }} &rarr;</a>
+								</article>
+								<article class="fh-card fh-card-compact fh-card-pic">
+									<img src="/images/gallery/education_training.webp" alt="" loading="lazy"/>
+									<h3 id="waysIcanhelp-subtitle4">{{ t.waysIcanhelp.subtitle4 | default: en.waysIcanhelp.subtitle4 }}</h3>
+									<p id="waysIcanhelp-text4">{{ t.waysIcanhelp.text4 | default: en.waysIcanhelp.text4 }}</p>
+									<a class="fh-more-link" href="{% include site/url.html to='services-education' %}">{{ t.waysIcanhelp.learnmore | default: en.waysIcanhelp.learnmore }} &rarr;</a>
+								</article>
+							</div>
+						</div>
+					</section>
+
+					<!-- Ways to start: free sparring session -> value proposition maps -> workshop or sprint  |  landing > start… -->
+					<section class="fh-section" id="waystostart">
+						<div class="fh-wrap">
+							<div class="fh-section-head">
+								<p class="fh-eyebrow">{{ t.landing.starteyebrow | default: en.landing.starteyebrow }}</p>
+								<h2 class="fh-h2">{{ t.landing.starttitle | default: en.landing.starttitle }}</h2>
+							</div>
+							{%- capture start1 %}{% include site/url.html to='contact' %}#offer{% endcapture -%}
+							{%- capture start2 %}/think-tank/sustainable-value-proposition/{{ lang }}/{% endcapture -%}
+							{%- capture start3 %}{% include site/url.html to='services-innovation' %}{% endcapture -%}
+							{%- assign starts = start1 | append: "|" | append: start2 | append: "|" | append: start3 | split: "|" %}
+							<ol class="rp-steps rp-steps-3 fh-start">
+								{%- for href in starts %}
+								{%- capture kn %}start{{ forloop.index }}name{% endcapture %}{%- capture kt %}start{{ forloop.index }}text{% endcapture %}{%- capture kl %}start{{ forloop.index }}link{% endcapture %}
+								<li class="rp-step">
+									<span class="rp-step-num">{{ forloop.index }}</span>
+									<h3>{{ t.landing[kn] | default: en.landing[kn] }}</h3>
+									<p>{{ t.landing[kt] | default: en.landing[kt] }}</p>
+									<a class="fh-more-link" href="{{ href }}">{{ t.landing[kl] | default: en.landing[kl] }} &rarr;</a>
+								</li>
+								{%- endfor %}
+							</ol>
+						</div>
+					</section>
+
+					<!-- Questions we help you answer (+ the 79% statistic) -->
 					<section class="fh-section" id="whatIdo">
 						<div class="fh-wrap">
 							<div class="fh-value">
@@ -62,19 +122,6 @@ scripts: [think-tank.js]
 									<p id="landing-stat">{{ t.landing.stat | default: en.landing.stat }}</p>
 									<p class="fh-stat-source" id="landing-statsource">{{ t.landing.statsource | default: en.landing.statsource }}</p>
 								</div>
-							</div>
-						</div>
-					</section>
-
-					<!-- Offer teaser (full offer on the Contact page) -->
-					<section class="fh-section fh-offer-section" id="offer">
-						<div class="fh-wrap">
-							<div class="fh-offer">
-								<div class="fh-offer-text">
-									<p class="fh-eyebrow" id="landing-offereyebrow">{{ t.landing.offereyebrow | default: en.landing.offereyebrow }}</p>
-									<p id="landing-offertext">{{ t.landing.offertext | default: en.landing.offertext }}</p>
-								</div>
-								<a href="{% include site/url.html to='contact' %}#offer" class="fh-btn fh-btn-primary" id="landing-offerlink">{{ t.landing.offerlink | default: en.landing.offerlink }} &rarr;</a>
 							</div>
 						</div>
 					</section>
@@ -120,38 +167,6 @@ scripts: [think-tank.js]
 									<p><b id="approach-title">{{ t.approach.title | default: en.approach.title }}</b> <span id="approach-subtitle">{{ t.approach.subtitle | default: en.approach.subtitle }}</span></p>
 								</div>
 								<a href="{% include site/url.html to='approach' %}" class="fh-btn fh-btn-sun" id="ourapproach-more">{{ t.ourapproach.more | default: en.ourapproach.more }}</a>
-							</div>
-						</div>
-					</section>
-
-					<!-- Services -->
-					<section class="fh-section" id="waysIcanhelp">
-						<div class="fh-wrap">
-							<div class="fh-section-head">
-								<p class="fh-eyebrow" id="waysIcanhelp-title">{{ t.waysIcanhelp.title | default: en.waysIcanhelp.title }}</p>
-								<h2 class="fh-h2" id="waysIcanhelp-subtitle">{{ t.waysIcanhelp.subtitle | default: en.waysIcanhelp.subtitle }}</h2>
-							</div>
-							<div class="fh-grid fh-grid-4">
-								<article class="fh-card fh-card-compact fh-card-pic">
-									<img src="/images/gallery/consultancy.webp" alt="" loading="lazy"/>
-									<h3 id="waysIcanhelp-subtitle1">{{ t.waysIcanhelp.subtitle1 | default: en.waysIcanhelp.subtitle1 }}</h3>
-									<p id="waysIcanhelp-text1">{{ t.waysIcanhelp.text1 | default: en.waysIcanhelp.text1 }}</p>
-								</article>
-								<article class="fh-card fh-card-compact fh-card-pic">
-									<img src="/images/gallery/innovation_workshop.webp" alt="" loading="lazy"/>
-									<h3 id="waysIcanhelp-subtitle2">{{ t.waysIcanhelp.subtitle2 | default: en.waysIcanhelp.subtitle2 }}</h3>
-									<p id="waysIcanhelp-text2">{{ t.waysIcanhelp.text2 | default: en.waysIcanhelp.text2 }}</p>
-								</article>
-								<article class="fh-card fh-card-compact fh-card-pic">
-									<img src="/images/gallery/research.webp" alt="" loading="lazy"/>
-									<h3 id="waysIcanhelp-subtitle3">{{ t.waysIcanhelp.subtitle3 | default: en.waysIcanhelp.subtitle3 }}</h3>
-									<p id="waysIcanhelp-text3">{{ t.waysIcanhelp.text3 | default: en.waysIcanhelp.text3 }}</p>
-								</article>
-								<article class="fh-card fh-card-compact fh-card-pic">
-									<img src="/images/gallery/education_training.webp" alt="" loading="lazy"/>
-									<h3 id="waysIcanhelp-subtitle4">{{ t.waysIcanhelp.subtitle4 | default: en.waysIcanhelp.subtitle4 }}</h3>
-									<p id="waysIcanhelp-text4">{{ t.waysIcanhelp.text4 | default: en.waysIcanhelp.text4 }}</p>
-								</article>
 							</div>
 						</div>
 					</section>
