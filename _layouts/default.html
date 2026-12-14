@@ -41,6 +41,9 @@
 		{%- for src in layout.head_scripts %}
 		<script async src="{{ src }}"></script>
 		{%- endfor %}
+		{%- if site.google_site_verification %}
+		<meta name="google-site-verification" content="{{ site.google_site_verification }}" />
+		{%- endif %}
 		{% include site/analytics.html %}
 	</head>
 	<body class="{{ layout.body_class | default: 'homepage' }} is-preload fresh">

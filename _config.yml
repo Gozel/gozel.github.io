@@ -25,6 +25,8 @@ defaults:
 # Google Analytics: put the measurement ID here (e.g. "G-DVME2JVJE7") to switch it on,
 # leave empty ("") to switch it off. If you switch it on, the privacy policy must mention it,
 # and visitors should be asked for consent first (cookie banner).
+# Google Search Console ownership check (the "HTML tag" method); keep it, or Google drops the verification.
+google_site_verification: "8-7p9TwqynOXaPrLhhjCkDFSrs26QKMfsZclm7KBs-w"
 google_analytics: ""
 
 # Contact form (Formward, EU-hosted). Paste the form's address from the Formward dashboard,
