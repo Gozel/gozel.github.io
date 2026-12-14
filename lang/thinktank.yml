@@ -12,6 +12,7 @@ de:
   filter_audience: "Für:"
   filter_all: Alle
   filter_none: "Keine Beiträge für diese Auswahl."
+  demo_open: "Im Vollbild öffnen"
   gate_title: "Toolkit herunterladen"
   gate_text: "Bitte geben Sie Ihre E-Mail-Adresse ein. Danach startet der Download sofort."
   gate_email: "Ihre E-Mail-Adresse"
@@ -44,6 +45,7 @@ fr:
   filter_audience: "Pour&nbsp;:"
   filter_all: Tout
   filter_none: "Aucune publication pour cette sélection."
+  demo_open: "Ouvrir en plein écran"
   gate_title: "Télécharger la boîte à outils"
   gate_text: "Merci d’indiquer votre adresse e-mail. Le téléchargement démarre ensuite immédiatement."
   gate_email: "Votre adresse e-mail"
@@ -76,6 +78,7 @@ en:
   filter_audience: "For:"
   filter_all: All
   filter_none: "No pieces for this selection."
+  demo_open: "Open full screen"
   gate_title: "Download the toolkit"
   gate_text: "Please enter your email address. Your download starts straight away."
   gate_email: "Your email address"

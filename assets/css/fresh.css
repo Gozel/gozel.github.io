@@ -2726,3 +2726,43 @@ body.fresh .res-anchor {
 		opacity: 1;
 	}
 }
+
+/* Interactive example inside a Think Tank piece (_includes/tt/demo.html) */
+/* inside the white box, using nearly its full width (its padding is 4em, 2.5em and 1.25em) */
+body.fresh .tt-demo {
+	margin: 2em -3em;
+}
+
+	body.fresh .tt-demo iframe {
+		display: block;
+		width: 100%;
+		height: 900px;
+		border: 1px solid var(--fg-line);
+		border-radius: 14px;
+		background: #f5f6f1;
+	}
+
+@media screen and (max-width: 980px) {
+	body.fresh .tt-demo {
+		margin: 2em -1.5em;
+	}
+}
+
+@media screen and (max-width: 736px) {
+	body.fresh .tt-demo {
+		margin: 2em -0.75em;
+	}
+}
+
+	body.fresh .tt-demo figcaption {
+		max-width: 38em;
+		margin: 0.6em auto 0 auto;
+		font-size: 0.9em;
+		color: var(--fg-muted);
+	}
+
+	body.fresh .tt-demo-open {
+		font-weight: 700;
+		color: var(--fg-primary);
+		white-space: nowrap;
+	}

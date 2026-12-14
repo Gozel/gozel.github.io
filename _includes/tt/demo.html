@@ -1,0 +1,13 @@
+{%- comment -%}
+	Interactive example (an HTML file in the piece's folder, think-tank/images/<piece>/), shown
+	inside the piece at its full height and wider than the text, with a link to open it full screen.
+	{% include tt/demo.html src="ecosystem-map.html" title="Stakeholder map" caption="…" %}
+	The height follows the example's content (assets/js/think-tank.js).
+{%- endcomment -%}
+{%- assign piece = page.relative_path | remove_first: "_thinktank/" | split: "/" | first -%}
+{%- capture demo_src %}{% include tt/src.html src=include.src piece=piece %}{% endcapture -%}
+{%- assign t_demo = site.data.thinktank[page.slug] | default: site.data.thinktank.en -%}
+<figure class="tt-demo">
+	<iframe src="/{{ demo_src | strip }}" title="{{ include.title | escape }}" loading="lazy"></iframe>
+	<figcaption>{% if include.caption %}{{ include.caption | markdownify | remove: "<p>" | remove: "</p>" | strip }} {% endif %}<a class="tt-demo-open" href="/{{ demo_src | strip }}" target="_blank" rel="noopener">{{ t_demo.demo_open | default: site.data.thinktank.en.demo_open }} ↗</a></figcaption>
+</figure>

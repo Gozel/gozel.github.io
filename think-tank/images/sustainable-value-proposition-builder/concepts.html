@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three win-win concepts | Coal mine transition</title>
+<style>
+:root{--bg:#f4f6f1;--paper:#fffefa;--ink:#1d3330;--muted:#60736c;--line:#d7e0d8;--green:#659b59;--money:#3974c6;--red:#cf5d4c;--collab:#7e9d91;--people:#e8ad61;--org:#6b9b8b;--inst:#8499c2;--user:#244c43;--nature:#72a85c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:25px max(18px,calc((100vw - 1300px)/2));background:#e8eee7;border-bottom:1px solid var(--line)}
+.kicker{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#547269}
+h1{font-size:clamp(25px,3vw,38px);letter-spacing:-.03em;line-height:1.08;margin:7px 0 9px}
+header p{max-width:950px;color:#52675f;margin:0}
+main{max-width:1400px;margin:auto;padding:20px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tab{border:1px solid #cbd8ce;background:#fffefa;color:#34534a;padding:10px 15px;border-radius:99px;font-weight:750;cursor:pointer}
+.tab[aria-selected=true]{background:#244c43;color:white;border-color:#244c43}
+.summary{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:17px 19px;margin-bottom:14px}
+.summary h2{margin:0 0 5px;font-size:21px}.summary p{margin:0;color:#465d54}
+.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:10px}.chip{font-size:11px;background:#edf2eb;border-radius:99px;padding:5px 9px;color:#4e685d}
+.grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(280px,.8fr);gap:14px}
+.mapbox,.panel,.compare{background:var(--paper);border:1px solid var(--line);border-radius:16px}
+.mapbox{padding:12px;min-height:570px}.mapbox svg{width:100%;height:auto;display:block;max-height:590px}
+.panel{padding:18px;min-height:570px}.panel h3{margin:7px 0;font-size:20px}.panel .muted{color:var(--muted);font-size:13px}
+.node{cursor:pointer;outline:none}.node circle{stroke:white;stroke-width:3;filter:drop-shadow(0 3px 4px #18352b22)}.node.selected circle,.node:focus circle{stroke:#172e29;stroke-width:5}
+.node text{font-size:12px;font-weight:750;text-anchor:middle;fill:#203a34;paint-order:stroke;stroke:#fffefa;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.node .small{font-size:10px;font-weight:600;fill:#63766d}
+.center circle{fill:var(--user)}.center text{fill:white;stroke:var(--user)}.people circle{fill:var(--people)}.org circle{fill:var(--org)}.institution circle{fill:var(--inst)}.nature circle{fill:var(--nature)}
+.edge{fill:none;stroke-width:2.4;opacity:.8}.edge.collab{stroke:var(--collab);stroke-dasharray:6 5}.edge.money{stroke:var(--money);stroke-width:3}.edge.impact{stroke:var(--green);stroke-dasharray:2 5}.edge.risk{stroke:var(--red);stroke-width:3;stroke-dasharray:2 4}
+.legend{display:flex;gap:12px;flex-wrap:wrap;padding:6px 5px;color:#5a6e65;font-size:11px}.key{display:inline-flex;align-items:center;gap:5px}.swatch{width:9px;height:9px;border-radius:50%}.line{width:20px;border-top:2px solid}.line.dashed{border-top-style:dashed}.line.dotted{border-top-style:dotted}
+.flow{border-top:1px solid #e6ece5;padding:11px 0}.flow strong{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:#567268;margin-bottom:4px}.flow p{margin:0;font-size:13px;color:#344b43}
+.loop{border-left:3px solid var(--red);background:#fff3ef;padding:10px 12px;border-radius:0 9px 9px 0;margin-top:12px;font-size:12px;color:#6e4038}
+.compare{margin-top:16px;padding:18px;overflow-x:auto}.compare h2{font-size:18px;margin:0 0 10px}
+table{width:100%;border-collapse:collapse;min-width:720px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #e4eae3;font-size:12px;vertical-align:top}th{background:#f1f5ef;color:#425b51}.plus{color:#24734d;font-weight:800}.neutral{color:#7b6c3e;font-weight:800}.minus{color:#bd4d3e;font-weight:800}
+.questions{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.q{background:#e9efe8;border-radius:12px;padding:13px;font-weight:700;font-size:13px}
+.caveat{font-size:11px;color:#687a71;margin:12px 2px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.mapbox{min-height:0}.panel{min-height:0}.questions{grid-template-columns:1fr}}
+@media(max-width:520px){main{padding:12px}.mapbox{padding:3px}.node text{font-size:10px}.node .small{font-size:8px}}
+</style><script>/* shown inside a Think Tank piece: the article already gives the title and challenge */if(window.self!==window.top)document.documentElement.classList.add("embedded")</script>
+<style>.embedded body>header{display:none}.embedded #panel{scroll-margin-top:96px}.embedded main{padding-top:14px;max-width:none}.embedded .mapbox,.embedded .panel{min-height:0}.embedded .mapbox svg{max-height:none}@media(min-width:851px){.embedded .grid{grid-template-columns:minmax(0,2.1fr) minmax(280px,1fr)}}</style>
+</head><body>
+<header><div class="kicker">Workshop exploration · three deliberately different directions</div><h1>What could the mine become?</h1><p>Three early concepts reuse different assets and create value in different ways. Switch between maps, select stakeholders to inspect what they give and get, and look for money flows and backfire loops. These are hypotheses to challenge—not recommendations.</p></header>
+<main>
+<nav class="tabs" id="tabs" aria-label="Select concept"></nav>
+<section class="summary" id="summary"></section>
+<div class="grid"><section class="mapbox"><div id="map"></div>
+<div class="legend">
+<span class="key"><i class="swatch" style="background:var(--user)"></i>Company / concept owner</span><span class="key"><i class="swatch" style="background:var(--people)"></i>People</span><span class="key"><i class="swatch" style="background:var(--org)"></i>Organisations</span><span class="key"><i class="swatch" style="background:var(--inst)"></i>Institutions</span><span class="key"><i class="swatch" style="background:var(--nature)"></i>Nature</span>
+<span class="key"><i class="line" style="border-color:var(--money)"></i>Money / payment</span><span class="key"><i class="line dashed" style="border-color:var(--collab)"></i>Collaboration / exchange</span><span class="key"><i class="line dotted" style="border-color:var(--red)"></i>Backfire / pressure</span></div></section>
+<aside class="panel" id="panel"><div class="muted">Select a stakeholder on the map.</div></aside></div>
+<section class="compare"><h2>Win-win check · initial hypotheses</h2><div id="table"></div><div class="caveat">+ plausible gain · ○ neutral / unresolved · − potential loss or burden. A minus flags a risk to investigate and mitigate, not an accepted trade-off. These are prompts for discussion, not impact assessments. A “+” for nature requires measurable ecological improvement, not simply a lower impact.</div></section>
+<div class="questions"><div class="q">1. Who is missing, or could bear a cost without having a voice?</div><div class="q">2. Which concept could we test with real partners this month?</div><div class="q">3. What evidence would make each stakeholder genuinely say yes?</div></div>
+<p class="caveat"><strong>Important:</strong> feasibility depends on asset ownership and condition, site contamination, mine-water chemistry and hydrology, permits, local demand, financing and remediation duties. Validate these before treating any asset as available.</p>
+</main>
+<script>
+const data = [{"id": "hub", "title": "Regional equipment remanufacturing hub", "sentence": "The mine turns its workshops and engineering skills into a shared repair, refurbishment and leasing hub for local industry.", "basis": "Circular economy · industrial symbiosis · service & performance / closing the loop", "money": "Repair fees, equipment leasing, resale margins and service contracts.", "loop": "Cheap refurbished equipment could increase total equipment use and material throughput. Prevent this with durability standards, repair-first contracts, take-back obligations and transparent lifecycle reporting.", "nodes": [["Workers & unions", "people", "Skills, repair know-how", "Skilled local jobs"], ["Regional suppliers", "org", "Parts, specialist services", "New contracts"], ["Local manufacturers", "org", "Used equipment, demand", "Lower-cost machinery"], ["Mining company", "user", "Workshops, equipment", "New service revenue"], ["Training providers", "institution", "Accreditation, courses", "Applied training"], ["Community", "people", "Local knowledge, support", "Jobs, less waste"], ["Soil & habitats", "nature", "Finite material capacity", "Less extraction, waste"]], "edges": [[0, 1, "collab"], [1, 2, "collab"], [2, 3, "money"], [3, 0, "money"], [4, 0, "collab"], [3, 6, "impact"], [5, 3, "collab"], [2, 6, "risk"]]}, {"id": "heat", "title": "Mine-water heat and thermal storage", "sentence": "The company and local energy partners reuse suitable mine workings and surface infrastructure to supply low-carbon heat to nearby buildings.", "basis": "Environmental systems · infrastructure reuse · service & performance / access provision", "money": "Long-term heat-service contracts, connection fees and energy sales.", "loop": "Growing heat demand could drive excessive abstraction, alter groundwater conditions or lock customers into an unsuitable system. Prevent this with independent hydrogeological monitoring, ecological thresholds, staged pilots and exit clauses.", "nodes": [["Mining company", "user", "Shafts, site data", "Lease, heat revenue"], ["Energy utility / operator", "org", "Capital, operations", "Long-term heat sales"], ["Residents & businesses", "people", "Heat demand, fees", "Stable local heat"], ["Municipality", "institution", "Coordination, anchor loads", "Local energy resilience"], ["Workers & unions", "people", "Plant skills, safety", "New technical jobs"], ["Water system", "nature", "Heat exchange capacity", "Protected water quality"], ["Soil & habitats", "nature", "Ecological constraints", "Lower emissions, safeguards"]], "edges": [[0, 1, "collab"], [1, 2, "money"], [2, 1, "money"], [3, 1, "collab"], [0, 4, "money"], [1, 5, "risk"], [1, 6, "impact"], [3, 2, "collab"]]}, {"id": "restore", "title": "Industrial land restoration partnership", "sentence": "The mine converts suitable land into restored habitats and sells long-term restoration, monitoring and land-stewardship services to public and private clients.", "basis": "Ecology · regenerative design · social mission / service & performance / community platform", "money": "Paid restoration contracts, monitoring services and carefully governed stewardship agreements.", "loop": "Nature claims could become greenwashing or offsetting that delays real emissions cuts; commercial pressure could favour easy-to-count habitats. Prevent this with independent ecological baselines, long-term monitoring, additionality rules and no claim of replacing emissions reductions.", "nodes": [["Mining company", "user", "Land, machinery, site access", "Restoration income"], ["Ecological specialists", "org", "Baseline, restoration plans", "Expertise contracts"], ["Local authority", "institution", "Public land priorities", "Healthier landscapes"], ["Community groups", "people", "Local knowledge, stewardship", "Access, green space"], ["Workers & unions", "people", "Earthworks, maintenance", "New restoration jobs"], ["Water system", "nature", "Catchment processes", "Cleaner, connected waters"], ["Soil & habitats", "nature", "Ecological recovery", "Healthy soil, habitat"]], "edges": [[0, 1, "money"], [1, 0, "collab"], [2, 0, "money"], [0, 4, "money"], [3, 1, "collab"], [1, 6, "impact"], [1, 5, "impact"], [2, 3, "collab"]]}];
+const ns="http://www.w3.org/2000/svg";
+let active=0;
+const layouts=[
+ [[380,300],[380,95],[155,180],[600,175],[600,435],[160,450],[380,535]],
+ [[380,300],[380,95],[155,180],[600,175],[600,435],[160,450],[380,535]],
+ [[380,300],[380,95],[155,180],[600,175],[600,435],[160,450],[380,535]]
+];
+function svgEl(tag,attrs,parent){const n=document.createElementNS(ns,tag);Object.entries(attrs||{}).forEach(([k,v])=>n.setAttribute(k,v));parent.appendChild(n);return n}
+function setTab(i){active=i;document.querySelectorAll(".tab").forEach((b,j)=>b.setAttribute("aria-selected",j===i));render()}
+function render(){
+ const c=data[active];
+ document.getElementById("summary").innerHTML=`<h2>${c.title}</h2><p>${c.sentence}</p><div class="meta"><span class="chip">Inspired by: ${c.basis}</span><span class="chip">Revenue: ${c.money}</span></div>`;
+ const host=document.getElementById("map");host.innerHTML="";
+ const svg=svgEl("svg",{viewBox:"0 0 760 590",role:"img","aria-label":c.title+" stakeholder map"},host);
+ svgEl("circle",{cx:380,cy:300,r:120,fill:"none",stroke:"#dce5dc","stroke-dasharray":"4 7"},svg);
+ const pos=layouts[active];
+ c.edges.forEach(([a,b,type])=>{let [x1,y1]=pos[a],[x2,y2]=pos[b];svgEl("line",{x1,y1,x2,y2,class:"edge "+type,"data-a":a,"data-b":b},svg)});
+ c.nodes.forEach((n,i)=>{
+  let [x,y]=pos[i],g=svgEl("g",{class:"node "+(n[1]==="user"?"center":n[1]),tabindex:"0",role:"button","aria-label":"Select "+n[0]},svg);
+  g.dataset.idx=i;svgEl("circle",{cx:x,cy:y,r:n[1]==="user"?48:(n[1]==="nature"?29:26)},g);
+  let t=svgEl("text",{x,y:y-2},g);let words=n[0].split(" ");let lines=words.length>2?[words.slice(0,Math.ceil(words.length/2)).join(" "),words.slice(Math.ceil(words.length/2)).join(" ")]:[n[0]];
+  lines.forEach((v,j)=>{let sp=svgEl("tspan",{x,dy:j===0?0:14},t);sp.textContent=v});
+  let sub=svgEl("text",{x,y:y+25,class:"small"},g);sub.textContent=n[1]==="nature"?"NATURE":n[1]==="user"?"CONCEPT OWNER":n[1].toUpperCase();
+  g.addEventListener("click",()=>selectNode(i));g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();selectNode(i)}});
+ });
+ document.getElementById("panel").innerHTML=`<h3>Explore the map</h3><p class="muted">Select any stakeholder to see the exchange: what they give, what they get, and where the relationship might become problematic.</p><div class="loop"><strong>Backfire loop to watch</strong><br>${c.loop}</div>`;
+}
+function selectNode(i){
+ const c=data[active],n=c.nodes[i];document.querySelectorAll(".node").forEach((x,j)=>x.classList.toggle("selected",j===i));
+ const related=c.edges.filter(e=>e[0]===i||e[1]===i).map(e=>{let other=e[0]===i?e[1]:e[0];return `<span class="chip">${e[2]==="money"?"Money":e[2]==="risk"?"Backfire risk":e[2]==="impact"?"Nature impact":"Collaboration"} · ${c.nodes[other][0]}</span>`}).join(" ");
+ document.getElementById("panel").innerHTML=`<span class="chip">${n[1]==="nature"?"Natural system":n[1]==="user"?"Concept owner":n[1]}</span><h3>${n[0]}</h3><div class="flow"><strong>Gives</strong><p>${n[2]}</p></div><div class="flow"><strong>Gets</strong><p>${n[3]}</p></div><div class="flow"><strong>Connected flows</strong><div class="meta">${related||"No direct exchange mapped"}</div></div><div class="loop"><strong>Watch for</strong><br>${c.loop}</div>`;
+ showPanel(document.getElementById("panel"));
+}
+// when the panel sits below the map (narrow screens), bring it into view
+function showPanel(p){if(window.matchMedia("(max-width:850px)").matches)setTimeout(()=>p.scrollIntoView({behavior:"smooth",block:"start"}),200)}
+function makeTable(){
+ const rows=["Mining company","Employees & unions","Regional suppliers / operators","Local customers / residents","Municipality","Training / ecological partners","Water system","Soil & habitats"];
+ const scores=[
+ ["+ New revenue","+ Repair jobs","+ Service contracts","− Traffic / noise risk","○ Indirect benefit","+ Skills demand","+ Less extraction","+ Less waste"],
+ ["+ Lease / heat income","+ Technical jobs","+ Operator contracts","+ Stable local heat","+ Energy resilience","○ Training / monitoring","○ Water safeguards needed","○ Habitat safeguards needed"],
+ ["+ Restoration income","+ Restoration jobs","+ Specialist contracts","+ Green space / access","+ Healthier landscapes","+ Ecological contracts","+ Catchment recovery","+ Habitat recovery"]
+ ];
+ let h="<table><thead><tr><th>Stakeholder</th>"+data.map(c=>`<th>${c.title}</th>`).join("")+"</tr></thead><tbody>";
+ rows.forEach((r,i)=>{h+=`<tr><th>${r}</th>`+scores.map((col,j)=>{let val=col[i];let cls=val.trim().startsWith("+")?"plus":val.trim().startsWith("−")?"minus":"neutral";return `<td class="${cls}">${val}</td>`}).join("")+"</tr>"});
+ h+="</tbody></table>";document.getElementById("table").innerHTML=h;
+}
+data.forEach((c,i)=>{let b=document.createElement("button");b.className="tab";b.textContent=(i+1)+". "+c.title;b.setAttribute("aria-selected",i===0);b.onclick=()=>setTab(i);document.getElementById("tabs").appendChild(b)});
+makeTable();render();
+</script></body></html>

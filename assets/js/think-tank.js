@@ -41,6 +41,26 @@ if (ttPost) {
 	});
 }
 
+/* ---------- Interactive examples in a piece (_includes/tt/demo.html) ---------- */
+
+// Each example is a page of this site, so its height can be read: the frame grows with
+// its content (e.g. when a stakeholder profile opens) instead of showing a scroll bar.
+document.querySelectorAll(".tt-demo iframe").forEach(frame => {
+	function fit() {
+		const doc = frame.contentDocument;
+		if (doc && doc.documentElement) frame.style.height = doc.documentElement.scrollHeight + "px";
+	}
+	function watch() {
+		fit();
+		const doc = frame.contentDocument;
+		if (doc && doc.body && "ResizeObserver" in window) new ResizeObserver(fit).observe(doc.body);
+	}
+	frame.addEventListener("load", watch);
+	// the example may have finished loading before this script ran
+	const doc = frame.contentDocument;
+	if (doc && doc.readyState === "complete" && doc.URL !== "about:blank") watch();
+});
+
 /* ---------- Overview ---------- */
 
 const ttPieces = document.querySelectorAll(".tt-piece");

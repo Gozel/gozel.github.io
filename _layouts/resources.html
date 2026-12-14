@@ -62,7 +62,11 @@ scripts: [resources.js]
 							{%- elsif first == "/" -%}
 								{%- assign href = item.url -%}{%- assign external = true -%}{%- assign action = r.download | default: re.download -%}
 							{%- elsif item.url contains "think-tank/" -%}
-								{%- assign href = "/" | append: item.url | append: lang | append: "/" -%}{%- assign external = false -%}{%- assign action = r.open | default: re.open -%}
+								{%- comment %} the piece in the reader's language if it exists, otherwise in English {% endcomment -%}
+								{%- assign href = "/" | append: item.url | append: lang | append: "/" -%}
+								{%- assign translated = site.thinktank | where: "url", href | first -%}
+								{%- unless translated %}{% assign href = "/" | append: item.url | append: "en/" %}{% endunless -%}
+								{%- assign external = false -%}{%- assign action = r.open | default: re.open -%}
 							{%- else -%}
 								{%- capture href %}{% include site/url.html to=item.url %}{% endcapture -%}{%- assign external = false -%}{%- assign action = r.open | default: re.open -%}
 							{%- endif -%}
@@ -71,7 +75,7 @@ scripts: [resources.js]
 								{%- if item.featured and item.image %}
 								<a class="res-featured-image" href="{{ href }}" tabindex="-1" aria-hidden="true"><img src="/{{ item.image }}" alt="" loading="lazy"/></a>
 								<div class="res-featured-body">
-								<p class="fh-eyebrow">{{ r.featuredeyebrow | default: re.featuredeyebrow }}</p>
+								<p class="fh-eyebrow">{{ item.featured.eyebrow[lang] | default: item.featured.eyebrow.en }}</p>
 								{%- endif %}
 								<p class="res-tags">
 									{%- if item.own %}<span class="res-badge">{{ r.badge_own | default: re.badge_own }}</span>{% endif %}
@@ -79,13 +83,13 @@ scripts: [resources.js]
 								</p>
 								<h3><a href="{{ href }}"{% if external %} target="_blank" rel="noopener"{% endif %}>{{ item.name }}</a></h3>
 								{%- if item.featured %}
-								<p>{{ r.featuredtext | default: re.featuredtext }}</p>
+								<p>{{ item.featured.text[lang] | default: item.featured.text.en }}</p>
 								{%- else %}
 								<p>{{ item[lang] | default: item.en }}</p>
 								{%- endif %}
 								<p class="res-links">
 									{%- if item.featured %}
-									<a class="button res-featured-button" href="{{ href }}"{% if external %} target="_blank" rel="noopener"{% endif %}>{{ r.featuredaction | default: re.featuredaction }} →</a>
+									<a class="button res-featured-button" href="{{ href }}"{% if external %} target="_blank" rel="noopener"{% endif %}>{{ item.featured.action[lang] | default: item.featured.action.en }} →</a>
 									{%- else %}
 									<a class="rp-link-more" href="{{ href }}"{% if external %} target="_blank" rel="noopener"{% endif %}>{{ action }} →</a>
 									{%- endif %}

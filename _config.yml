@@ -4,6 +4,10 @@
 url: "https://shakeri.eu"
 markdown: kramdown
 
+# Old addresses that forward to a page's current one: add "redirect_from: /old/address/" to the page's header.
+plugins:
+  - jekyll-redirect-from
+
 # Think Tank pieces: _thinktank/<piece>/<lang>.md  ->  /think-tank/<piece>/<lang>/
 collections:
   thinktank:

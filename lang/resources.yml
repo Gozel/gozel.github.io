@@ -13,7 +13,8 @@
 #   own:       true = made by Shakeri et al.; leave out for resources by others
 #   free:      true = free to use (even if a paid book or print version also exists); used by the filter
 #   kind:      tool, toolkit, guide, book, paper, method or course (shown as a small label)
-#   featured:  true = shown as a large highlighted card (with image: path from the site root)
+#   featured:  shows the resource as a large highlighted card, with image: (path from the site root)
+#              and its own eyebrow / text / action (button) in en, fr and de
 #   en/fr/de:  one sentence on what it is and why it helps. If the resource itself is free and
 #              has no free_link, say so and wrap the word in <strong>…</strong> (highlighted).
 #              With a free_link, leave "free" out of the text: the link already says it.
@@ -95,7 +96,19 @@ clusters:
         free: true
         own: true
         kind: toolkit
-        featured: true
+        featured:
+          eyebrow:
+            en: "Our free toolkit"
+            fr: "Notre boîte à outils gratuite"
+            de: "Unser kostenloses Toolkit"
+          text:
+            en: "Map a system with people and the wider living world: seven steps, four guiding questions and a worked example on every page. <strong>Free</strong> to use in workshops and teaching."
+            fr: "Cartographiez un système avec les humains et l’ensemble du monde vivant : sept étapes, quatre questions directrices et un exemple concret sur chaque page. Libre et <strong>gratuit</strong> pour les ateliers et l’enseignement."
+            de: "Kartieren Sie ein System mit Menschen und der gesamten belebten Welt: sieben Schritte, vier Leitfragen und ein durchgehendes Beispiel auf jeder Seite. <strong>Kostenlos</strong> nutzbar für Workshops und Lehre."
+          action:
+            en: "Get the toolkit"
+            fr: "Obtenir la boîte à outils"
+            de: "Zum Toolkit"
         image: think-tank/images/systemic-more-than-human-design-toolkit/More-than-Human-Systems-Mapping-Toolkit.png
         en: Our step-by-step workshop tool for mapping systems with people and the wider living world.
         fr: Notre outil d’atelier, étape par étape, pour cartographier les systèmes avec les humains et l’ensemble du monde vivant.
@@ -135,6 +148,28 @@ clusters:
       fr: Des modèles éprouvés pour gagner de l’argent tout en créant de la valeur écologique et sociale.
       de: Bewährte Muster, um Geld zu verdienen und dabei ökologischen und sozialen Mehrwert zu schaffen.
     items:
+      - name: Sustainable Value Proposition Builder
+        url: think-tank/sustainable-value-proposition-builder/
+        own: true
+        free: false
+        kind: tool
+        featured:
+          eyebrow:
+            en: "Our interactive tool"
+            fr: "Notre outil interactif"
+            de: "Unser interaktives Tool"
+          text:
+            en: "Map everyone a business depends on and affects, profile each stakeholder and compare win-win concepts side by side. See it in action with a coal mine that needs a new revenue stream."
+            fr: "Cartographiez toutes les parties dont une entreprise dépend et qu’elle affecte, dressez le profil de chacune et comparez des concepts gagnant-gagnant côte à côte. Découvrez-le en action avec une mine de charbon en quête d’une nouvelle source de revenus."
+            de: "Kartieren Sie alle, von denen ein Unternehmen abhängt und die es beeinflusst, erstellen Sie für jeden ein Profil und vergleichen Sie Win-win-Konzepte direkt miteinander. Erleben Sie es am Beispiel eines Kohlebergwerks, das eine neue Einnahmequelle braucht."
+          action:
+            en: "See how it works"
+            fr: "Voir comment ça marche"
+            de: "So funktioniert es"
+        image: think-tank/images/sustainable-value-proposition-builder/card.jpg   # same proportions as the toolkit image
+        en: Our interactive tool for designing value propositions that work for customers, the business, the community and the living world, from stakeholder map to compared win-win concepts.
+        fr: Notre outil interactif pour concevoir des propositions de valeur qui fonctionnent pour les clients, l’entreprise, la communauté et le monde vivant, de la cartographie des parties prenantes à la comparaison de concepts gagnant-gagnant.
+        de: Unser interaktives Tool, um Wertversprechen zu gestalten, die für Kund:innen, das Unternehmen, die Gemeinschaft und die belebte Welt funktionieren – von der Stakeholder-Karte bis zum Vergleich von Win-win-Konzepten.
       - name: Sustainable Business Model Design
         url: https://www.sustainablebusiness.design/
         free: true

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coal-to-next: Stakeholder ecosystem map</title>
+<style>
+:root{
+ --ink:#172b2a;--muted:#60716d;--paper:#f5f6f1;--card:#fffefa;--line:#cbd5ce;
+ --user:#173f3a;--people:#e8a34b;--org:#5b8f83;--institution:#7189bb;--nature:#79a85b;
+ --dependency:#287c72;--collab:#6586bd;--tension:#d27655;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:26px clamp(18px,4vw,54px) 18px;background:#e8eee8;border-bottom:1px solid var(--line)}
+.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:11px;font-weight:800;color:#55716a}
+h1{font-size:clamp(25px,3vw,39px);line-height:1.08;margin:8px 0 10px;max-width:900px;letter-spacing:-.035em}
+header p{max-width:900px;color:#4f625d;margin:0}
+.challenge{margin-top:15px;padding:12px 15px;border-left:4px solid #d59a4c;background:#f8f6ed;max-width:1000px}
+main{padding:22px clamp(12px,3vw,40px) 40px;max-width:1500px;margin:auto}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.topline h2{font-size:18px;margin:0}
+.hint{font-size:13px;color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,.9fr);gap:16px;align-items:stretch}
+.map-card,.detail-card,.insights{background:var(--card);border:1px solid #dce3dc;border-radius:18px;box-shadow:0 5px 20px #1d38300b}
+.map-card{padding:12px;min-height:640px;position:relative;overflow:hidden}
+.map-wrap{width:100%;height:610px;position:relative}
+svg{width:100%;height:100%;display:block}
+.ring{fill:none;stroke:#dce4dd;stroke-width:1.2;stroke-dasharray:4 7}
+.link{fill:none;stroke-width:2.2;opacity:.78}
+.link.dependency{stroke:var(--dependency)}
+.link.collaboration{stroke:var(--collab);stroke-dasharray:7 5}
+.link.tension{stroke:var(--tension);stroke-dasharray:2 5;stroke-width:2.8}
+.link.dim{opacity:.08}
+.node{cursor:pointer;outline:none}
+.node circle{stroke:#fffefa;stroke-width:3;filter:drop-shadow(0 3px 4px #173f3a20);transition:stroke-width .15s,filter .15s}
+.node:hover circle,.node:focus circle,.node.selected circle{stroke:#173f3a;stroke-width:5;filter:drop-shadow(0 4px 7px #173f3a35)}
+.node text{font-size:12px;font-weight:750;fill:#203633;text-anchor:middle;paint-order:stroke;stroke:#fffefa;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.node .sub{font-size:10px;font-weight:550;fill:#61736d}
+.center circle{fill:var(--user);stroke:#fffefa;stroke-width:5}
+.center text{fill:white;stroke:var(--user);font-size:14px}
+.center .sub{fill:#d7e8df;stroke:var(--user)}
+.cat-people circle{fill:var(--people)}.cat-org circle{fill:var(--org)}.cat-institution circle{fill:var(--institution)}.cat-nature circle{fill:var(--nature)}
+.map-label{font-size:10px;fill:#879790;letter-spacing:.12em;font-weight:800}
+.legend{display:flex;gap:12px;flex-wrap:wrap;padding:9px 5px 3px;font-size:11px;color:#52655e}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.linekey{width:22px;height:0;border-top:2px solid;display:inline-block}
+.linekey.dash{border-top-style:dashed}.linekey.dots{border-top-style:dotted}
+.detail-card{padding:22px;min-height:640px;display:flex;flex-direction:column}
+.detail-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.badge{font-size:10px;text-transform:uppercase;letter-spacing:.1em;font-weight:800;padding:5px 8px;border-radius:99px;background:#edf2ed;color:#49635b}
+.priority{font-size:11px;color:#63736e;margin-top:8px}
+.detail-card h2{font-size:25px;line-height:1.12;margin:12px 0 8px;letter-spacing:-.025em}
+.detail-card .intro{color:#53665f;margin:0 0 14px}
+.section{padding:12px 0;border-top:1px solid #e7ece6}
+.section h3{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#527068;margin:0 0 5px}
+.section p{margin:0;color:#344a44;font-size:13px}
+.section ul{margin:5px 0 0;padding-left:17px;color:#344a44;font-size:13px}
+.section li{margin:3px 0}
+.relationships{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.pill{font-size:11px;border:1px solid #dce4dd;border-radius:99px;padding:4px 8px;color:#52645e;background:#fbfcf8}
+.status{font-size:11px;background:#fff3dd;color:#815b20;border-radius:8px;padding:8px 10px;margin-top:auto}
+.empty{margin:auto;text-align:center;max-width:300px;color:#667871}
+.empty strong{display:block;font-size:19px;color:var(--ink);margin-bottom:8px}
+.insights{margin-top:16px;padding:20px 22px}
+.insights h2{margin:0 0 12px;font-size:18px}
+.insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.insight{background:#f3f6f1;border-radius:12px;padding:14px}
+.insight h3{font-size:13px;margin:0 0 6px}
+.insight p{font-size:13px;color:#52645e;margin:0}
+.note{font-size:11px;color:#6b7b74;margin-top:14px}
+button.reset{border:1px solid #bdcbc1;border-radius:99px;background:#fffefa;padding:7px 12px;color:#36544b;font-weight:700;cursor:pointer}
+button.reset:hover{background:#edf3ed}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.map-card{min-height:540px}.map-wrap{height:510px}.detail-card{min-height:0}.insight-grid{grid-template-columns:1fr}}
+@media(max-width:520px){header{padding:22px 17px}.map-card{padding:4px;min-height:430px}.map-wrap{height:410px}.node text{font-size:10px}.node .sub{font-size:8px}.detail-card{padding:17px}.legend{gap:8px}}
+</style>
+<script>/* shown inside a Think Tank piece: the article already gives the title and challenge */if(window.self!==window.top)document.documentElement.classList.add("embedded")</script>
+<style>.embedded body>header{display:none}.embedded #detail{scroll-margin-top:96px}.embedded main{padding-top:14px;max-width:none}.embedded .map-card,.embedded .detail-card{min-height:0}.embedded .map-wrap{height:auto;aspect-ratio:760/610}@media(min-width:901px){.embedded .layout{grid-template-columns:minmax(0,2.1fr) minmax(320px,1fr)}}</style>
+</head>
+<body>
+<header>
+ <div class="eyebrow">Workshop tool · Ecosystem exploration</div>
+ <h1>Coal to next: reusing the assets of a mining company</h1>
+ <p>Explore who the transition depends on, who it affects, and where shared value might emerge. Select any stakeholder to open its profile and highlight its relationships.</p>
+ <div class="challenge"><strong>How might we…</strong> help a coal mining company, whose coal runs out within the next ten years, create a new revenue stream by reusing most of its existing assets?</div>
+</header>
+<main>
+ <div class="topline"><h2>Stakeholder ecosystem</h2><div class="hint">Select a node · Lines show dependencies, collaboration or potential tensions</div></div>
+ <div class="layout">
+  <section class="map-card" aria-label="Interactive stakeholder map">
+   <div class="map-wrap">
+    <svg id="map" viewBox="0 0 760 610" role="img" aria-label="Stakeholder ecosystem map with the mining company at the centre">
+     <circle class="ring" cx="380" cy="300" r="115"></circle><circle class="ring" cx="380" cy="300" r="235"></circle>
+     <text class="map-label" x="380" y="46" text-anchor="middle">PEOPLE · ORGANISATIONS · INSTITUTIONS · NATURE</text>
+     <g id="links"></g><g id="nodes"></g>
+    </svg>
+   </div>
+   <div class="legend">
+    <span><i class="dot" style="background:var(--user)"></i> User / company</span>
+    <span><i class="dot" style="background:var(--people)"></i> People</span>
+    <span><i class="dot" style="background:var(--org)"></i> Organisations</span>
+    <span><i class="dot" style="background:var(--institution)"></i> Institutions</span>
+    <span><i class="dot" style="background:var(--nature)"></i> Natural systems</span>
+    <span><i class="linekey"></i> Dependency</span>
+    <span><i class="linekey dash"></i> Collaboration</span>
+    <span><i class="linekey dots"></i> Potential tension</span>
+   </div>
+  </section>
+  <aside class="detail-card" id="detail" aria-live="polite">
+   <div class="empty"><strong>Start exploring</strong>Choose a stakeholder on the map to understand their role, needs, contributions and relationships.</div>
+  </aside>
+ </div>
+ <section class="insights">
+  <h2>Three things to explore as a team</h2>
+  <div class="insight-grid">
+   <div class="insight"><h3>↳ Hidden dependencies</h3><p>The company may depend on more than its physical assets: employee skills, permits, grid access, water availability, community trust and long-term site obligations could determine which new activities are viable.</p></div>
+   <div class="insight"><h3>↯ Potential conflicts</h3><p>A new industrial use could protect jobs and reuse infrastructure, yet increase water demand, traffic or pollution. A land sale could generate cash but conflict with remediation, community priorities or ecological recovery.</p></div>
+   <div class="insight"><h3>✳ Shared-value opportunities</h3><p>Explore whether existing land, buildings, grid connections, engineering skills and logistics could support lower-impact activities while funding site restoration, creating local employment and improving ecological conditions.</p></div>
+  </div>
+  <p class="note"><strong>How to use this map:</strong> Treat every profile and connection as a starting hypothesis, not a verified fact. Ask: Who is missing? What evidence would confirm this? Whose voice have we not heard? The map deliberately does not prescribe a replacement business.</p>
+ </section>
+</main>
+<script>
+const stakeholders = [
+ {id:"company",name:"Mining company",short:["Mining","company"],cat:"center",type:"User / company",priority:"Central actor · high influence and high dependency",
+  role:"The organisation seeking a viable business beyond coal extraction. It owns or controls some of the assets, employs people and carries operational, financial and site responsibilities.",
+  effect:"Its future depends on finding a use for assets that may otherwise become stranded. Decisions affect workers, suppliers, the local economy and the condition of the site.",
+  pains:["Declining core revenue and uncertainty about the next business model.","Assets may be specialised, costly to maintain or difficult to repurpose.","Closure, remediation, financing and regulatory obligations may compete for capital."],
+  needs:["A credible business case, customers and a route to market.","A realistic inventory of transferable assets, constraints and liabilities.","A transition plan that maintains trust and operational safety."],
+  gains:["New revenue and a more resilient portfolio.","More value from land, buildings, equipment, grid connections and expertise.","A managed transition that reduces stranded-asset and closure risks."],
+  motivations:["Long-term viability, cash flow, reputation and continuity.","Leadership incentives, shareholder expectations and legacy considerations."],
+  contributions:["Land, buildings, workshops, heavy equipment, logistics, power and water infrastructure (where available).","Engineering, geology, maintenance, safety, procurement and project-management expertise."],
+  tensions:["Short-term returns may conflict with long-term restoration or community needs.","The company may prefer control, while partners seek access or shared governance."],
+  collab:["Workers and unions","Local authority","Potential customers and operators","Regulators","Land, water and habitats"],
+  links:"The company depends on workers, permits, infrastructure and local legitimacy; it can collaborate with customers and institutions to test new uses."},
+ {id:"workers",name:"Employees & unions",short:["Employees &","unions"],cat:"people",type:"People",priority:"Very high exposure · high practical influence",
+  role:"Current employees, contractors and worker representatives whose livelihoods and skills are tied to the mine and its supply chain.",
+  effect:"They face uncertainty about jobs, identity, location and whether new roles will be accessible. They also hold much of the operational knowledge needed to reuse assets safely.",
+  pains:["Fear of job losses, retraining that does not lead to real jobs, or relocation.","Skills may be undervalued or not recognised by new employers.","Distrust if decisions are made without worker involvement."],
+  needs:["Early, honest information and meaningful participation.","Paid, recognised training linked to actual vacancies.","Safe working conditions, fair terms and pathways for different ages and skill levels."],
+  gains:["New local employment and career pathways.","Recognition of transferable technical and safety skills.","A stronger voice in shaping the transition."],
+  motivations:["Income security, dignity, community ties and a sense of purpose.","Fairness, continuity and confidence that promises will be kept."],
+  contributions:["Operational know-how, maintenance and safety expertise.","Ideas for adapting equipment and processes; peer networks and training support."],
+  tensions:["New business may need fewer people or different skills than the mine employs today.","Contractor interests and permanent employees' interests may differ."],
+  collab:["Mining company","Training providers","Local authority","New operators and employers"],
+  links:"Workers contribute essential tacit knowledge to asset audits and pilots; the company and training providers must connect training to real roles."},
+ {id:"community",name:"Local residents & community groups",short:["Local","community"],cat:"people",type:"People",priority:"High exposure · influence through trust and local legitimacy",
+  role:"Residents, nearby land users, community organisations and local businesses living with the mine's economic, social and environmental footprint.",
+  effect:"They may lose jobs and local spending when the mine contracts, but may also experience noise, traffic, dust, water impacts or land-use changes from a replacement activity.",
+  pains:["Fear of economic decline, abandoned industrial land or environmental harm.","Consultation fatigue and low trust if decisions feel predetermined.","New activity could bring disruption without local benefit."],
+  needs:["Transparent information about options, risks and timelines.","A meaningful say in future land use and local priorities.","Visible benefits such as jobs, services, skills and environmental improvement."],
+  gains:["A more diverse local economy and new services.","Reused sites rather than derelict or contaminated land.","Cleaner surroundings, accessible green space and community assets where appropriate."],
+  motivations:["Stable livelihoods, health, place identity and a fair transition.","Desire to shape the future of their town or region."],
+  contributions:["Local knowledge, social networks, needs and ideas for site reuse.","Feedback on acceptable impacts and what would create genuine local value."],
+  tensions:["Residents may support jobs but oppose traffic, noise, water use or industrial expansion.","Different neighbourhoods and groups may have different priorities."],
+  collab:["Mining company","Local authority","Workers","Nature and local environmental groups"],
+  links:"Community acceptance can enable or block plans; early co-design can reveal local needs that a purely asset-led search misses."},
+ {id:"authority",name:"Municipality & regional authority",short:["Local / regional","government"],cat:"institution",type:"Institution",priority:"High influence · enables land-use and place-based coordination",
+  role:"Municipal and regional bodies responsible for spatial planning, economic development, transport, local infrastructure and parts of the transition process.",
+  effect:"They face the prospect of lost tax revenue and employment, alongside opportunities to guide regeneration and attract new activity.",
+  pains:["Pressure to replace jobs and revenue quickly.","Limited budgets and capacity to coordinate complex redevelopment.","Conflicting land-use priorities and uncertainty over remediation responsibilities."],
+  needs:["A credible transition plan aligned with regional development and spatial plans.","Evidence on jobs, infrastructure, environmental impacts and public costs.","Coordination across landowners, agencies, residents and investors."],
+  gains:["A stronger and more diverse regional economy.","Productive reuse of industrial land and infrastructure.","Reduced long-term liabilities and improved quality of place."],
+  motivations:["Employment, tax base, public wellbeing, political accountability and regional competitiveness."],
+  contributions:["Planning decisions, convening power, local data and economic-development support.","Potential access to public funding and regional partnerships."],
+  tensions:["Pressure for rapid investment may conflict with careful consultation or ecological recovery.","Public support may be contested if benefits and burdens are uneven."],
+  collab:["Mining company","Community groups","Regional development agencies","Regulators","Training providers"],
+  links:"Authorities can connect the company to regional strategies, funding and partners, but must balance development with public and environmental interests."},
+ {id:"regulators",name:"Mining, environment & safety regulators",short:["Regulators &","inspectors"],cat:"institution",type:"Institution",priority:"Very high influence · formal permission and compliance",
+  role:"Relevant mining, environmental, occupational-safety, water and planning authorities. Exact bodies and responsibilities depend on the country and site.",
+  effect:"They assess whether operations, closures and proposed new uses meet legal requirements and protect people and the environment.",
+  pains:["Incomplete baseline data or unclear historic liabilities.","Novel uses may not fit existing permits or regulatory categories.","Pressure to make decisions while risks remain uncertain."],
+  needs:["Reliable site, contamination, water, safety and engineering data.","Clear accountability for remediation, monitoring and future operations.","Early engagement before major capital commitments."],
+  gains:["Safer sites, enforceable restoration and compliance.","Better monitoring and fewer unmanaged environmental liabilities."],
+  motivations:["Public safety, environmental protection, legal duties and precaution."],
+  contributions:["Permitting requirements, technical standards, inspections and guidance.","Clarity on constraints and the evidence required for approval."],
+  tensions:["Regulatory safeguards can add time and cost, while developers may seek speed.","A proposed new activity may transfer or obscure legacy liabilities if responsibilities are unclear."],
+  collab:["Mining company","Municipality","Environmental specialists","Water system and habitats"],
+  links:"Regulators shape which assets can be reused and under what conditions; involve them early to avoid designing an unpermittable concept."},
+ {id:"customers",name:"Potential customers & new operators",short:["Customers &","new operators"],cat:"org",type:"Organisations",priority:"High influence on commercial viability · often overlooked early",
+  role:"Businesses, infrastructure operators or service providers that might buy, lease, operate or partner in a new activity using the mine's assets.",
+  effect:"They may gain access to land, buildings, equipment, logistics or energy infrastructure, but inherit technical, legal and reputational risks if these are not understood.",
+  pains:["Unclear asset condition, ownership, access rights or remediation status.","High conversion costs and uncertain demand.","A site may be remote or lack the utilities, workforce or permissions required."],
+  needs:["A specific customer problem and reliable demand evidence.","Transparent due diligence, service levels, pricing and liability arrangements.","Assets that meet technical, safety and location requirements."],
+  gains:["Lower-cost access to suitable existing infrastructure.","Faster deployment than building from scratch, where conversion is viable.","Long-term partnerships and local skills."],
+  motivations:["Return on investment, reliability, speed, market access and risk control."],
+  contributions:["Market knowledge, capital, technology, operating capability and customers.","A reality check on which assets have commercial value."],
+  tensions:["Commercial requirements may drive land or resource use that conflicts with community or ecological priorities.","Operators may seek public subsidies or guarantees that shift risk to taxpayers."],
+  collab:["Mining company","Workers","Municipality","Utilities","Regulators"],
+  links:"These actors validate whether an idea can become a revenue stream; engage them before choosing a solution, not after."},
+ {id:"suppliers",name:"Suppliers & regional businesses",short:["Suppliers &","regional firms"],cat:"org",type:"Organisations",priority:"Medium–high dependency · important for local spillovers",
+  role:"Local contractors, equipment suppliers, engineering firms, logistics providers and service businesses connected to the mine.",
+  effect:"They may lose contracts as coal activity declines, but could adapt capabilities and supply new operations.",
+  pains:["Revenue concentration in one major customer.","Uncertainty about future demand and technical standards.","Limited capital or capacity to pivot independently."],
+  needs:["Early visibility of procurement needs and transition timelines.","Access to new customers, finance, training and partnerships.","Fair opportunities to compete for redevelopment work."],
+  gains:["New contracts in decommissioning, remediation, refurbishment or new industries.","Diversified customer base and transferable capabilities."],
+  motivations:["Business continuity, predictable demand, margins and regional relationships."],
+  contributions:["Specialist equipment, maintenance, fabrication, transport and local knowledge.","Rapid prototyping and practical delivery capacity."],
+  tensions:["Large external operators may bring their own supply chains, bypassing local firms.","Competition for limited transition funding and contracts."],
+  collab:["Mining company","Potential operators","Training providers","Municipality"],
+  links:"Suppliers can help assess and adapt existing assets; procurement choices determine whether value stays in the region."},
+ {id:"water",name:"Local water system",short:["Water","system"],cat:"nature",type:"Natural system",priority:"High ecological dependency and exposure · site-specific baseline needed",
+  role:"Groundwater, surface water, wetlands, streams and connected catchments around the mine. This is a living system, not simply a utility input.",
+  effect:"Mining and future uses can alter drainage, water quality, flows and demand. Legacy contamination or mine-water management may persist after extraction ends.",
+  pains:["Potential contamination, altered hydrology, sediment and excessive abstraction.","Cumulative pressures from agriculture, industry and climate change."],
+  needs:["Healthy water quality, natural flow regimes, connected habitats and sufficient water quantity.","Monitoring across the catchment, not only at the site boundary."],
+  gains:["Reduced pollution loads, restored wetlands and stream corridors.","Water-efficient operations and improved catchment resilience."],
+  motivations:["Not applicable: assess ecological conditions rather than human motivations."],
+  contributions:["Provides ecological functions, habitat, cooling and water where abstraction is sustainable.","Its condition is a constraint and an indicator of whether reuse is genuinely responsible."],
+  tensions:["A new industrial use may compete with ecosystems and residents for water.","Site drainage or remediation choices can shift impacts downstream."],
+  collab:["Mining company","Regulators","Municipality","Local community","Soil and habitats"],
+  links:"Map the site's water balance and contamination pathways before assuming water infrastructure is an asset available for a new business.",
+  nature:true},
+ {id:"land",name:"Soil, habitats & wildlife",short:["Soil &","habitats"],cat:"nature",type:"Natural system",priority:"High long-term exposure · regeneration opportunity",
+  role:"Soils, vegetation, wildlife, ecological corridors and habitats on and around the mine site, including disturbed and potentially contaminated land.",
+  effect:"Mining can fragment habitats, compact or contaminate soil and alter landforms. New development can either extend these pressures or create space and funding for restoration.",
+  pains:["Contamination, erosion, compaction, habitat fragmentation and invasive species.","Disturbance from traffic, noise, lighting and construction."],
+  needs:["Safe soil conditions, native vegetation, habitat connectivity and low disturbance.","Long-term restoration, monitoring and ecological management."],
+  gains:["Remediated land, connected habitats and increased native biodiversity.","Restored wetlands, grassland or woodland where ecologically appropriate."],
+  motivations:["Not applicable: describe ecological requirements for flourishing, not feelings or intentions."],
+  contributions:["Soil formation, carbon storage, flood buffering, pollination and habitat.","Ecological restoration can improve place quality and support some compatible activities."],
+  tensions:["Commercial reuse may seal soil, fragment habitats or delay restoration.","Renewable-energy or industrial installations are not automatically nature-positive."],
+  collab:["Mining company","Community groups","Regulators","Water system","Municipality"],
+  links:"Treat ecological baselines and restoration potential as design inputs from the start, not as offsetting work at the end.",
+  nature:true},
+ {id:"training",name:"Universities & training providers",short:["Universities &","training"],cat:"institution",type:"Institutions",priority:"Enabling influence · can bridge skills, evidence and experimentation",
+  role:"Universities, vocational colleges, applied research centres and workforce-development organisations in the region.",
+  effect:"They can help identify transferable skills, test technical feasibility and connect learning to emerging regional sectors.",
+  pains:["Research projects may be too short for complex industrial transitions.","Training can become disconnected from actual employer demand.","Limited access to site data or equipment."],
+  needs:["Clear problem statements, industry partners and access under safe conditions.","Longer-term collaboration and routes from research to implementation."],
+  gains:["Real-world research and teaching opportunities.","New partnerships, applied projects and regional impact."],
+  motivations:["Learning, research quality, employability, innovation and public benefit."],
+  contributions:["Skills mapping, feasibility studies, prototyping, testing and independent evidence.","Retraining programmes linked to specific future roles."],
+  tensions:["Academic timelines may differ from commercial urgency.","Training providers may promote courses before jobs and demand are confirmed."],
+  collab:["Workers and unions","Mining company","New operators","Municipality","Regional suppliers"],
+  links:"They can connect existing workforce capabilities to new sectors, but training should follow credible demand rather than precede it blindly."}
+];
+
+const positions = {
+ company:[380,300], workers:[380,115], community:[175,180], authority:[580,170],
+ regulators:[625,335], customers:[545,495], suppliers:[210,465],
+ water:[380,555], land:[95,330], training:[380,45]
+};
+const links = [
+ ["company","workers","dependency"],["company","authority","dependency"],["company","regulators","dependency"],
+ ["company","customers","collaboration"],["company","suppliers","collaboration"],["company","training","collaboration"],
+ ["workers","training","collaboration"],["workers","community","dependency"],
+ ["authority","community","collaboration"],["authority","regulators","collaboration"],
+ ["customers","regulators","dependency"],["customers","community","tension"],
+ ["suppliers","customers","collaboration"],["suppliers","workers","collaboration"],
+ ["company","water","tension"],["company","land","tension"],
+ ["regulators","water","dependency"],["regulators","land","dependency"],
+ ["community","water","dependency"],["community","land","collaboration"],
+ ["authority","land","collaboration"],["training","customers","collaboration"]
+];
+const svgNS="http://www.w3.org/2000/svg";
+const linkLayer=document.getElementById("links"), nodeLayer=document.getElementById("nodes");
+function el(tag,attrs,parent){const n=document.createElementNS(svgNS,tag);Object.entries(attrs||{}).forEach(([k,v])=>n.setAttribute(k,v));parent.appendChild(n);return n}
+links.forEach(([a,b,type])=>{const [x1,y1]=positions[a],[x2,y2]=positions[b];el("line",{x1,y1,x2,y2,class:"link "+type,"data-a":a,"data-b":b},linkLayer)});
+stakeholders.forEach(s=>{
+ const [x,y]=positions[s.id],g=el("g",{class:"node cat-"+s.cat+(s.cat==="center"?" center":""),tabindex:"0",role:"button","aria-label":"Open "+s.name,"data-id":s.id},nodeLayer);
+ el("circle",{cx:x,cy:y,r:s.cat==="center"?51:(s.nature?28:25)},g);
+ const lines=s.short;let t=el("text",{x,y:y+ (lines.length===1?4:-3)},g);
+ lines.forEach((line,i)=>{const span=el("tspan",{x,dy:i===0?0:14},t);span.textContent=line});
+ if(s.cat==="center"){const sub=el("text",{x,y:y+24,class:"sub"},g);sub.textContent="NEXT REVENUE STREAM"}
+ g.addEventListener("click",()=>select(s.id));g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();select(s.id)}});
+});
+function esc(x){return String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function list(items){return "<ul>"+items.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul>"}
+function section(title,content){return `<div class="section"><h3>${title}</h3>${content}</div>`}
+function select(id){
+ const s=stakeholders.find(x=>x.id===id);
+ document.querySelectorAll(".node").forEach(n=>n.classList.toggle("selected",n.dataset.id===id));
+ document.querySelectorAll(".link").forEach(l=>{const active=l.dataset.a===id||l.dataset.b===id;l.classList.toggle("dim",!active)});
+ const rel=links.filter(l=>l[0]===id||l[1]===id).map(([a,b,t])=>{const other=stakeholders.find(x=>x.id===(a===id?b:a));return `<span class="pill">${t==="dependency"?"↳ Dependency":t==="collaboration"?"↔ Collaboration":"↯ Potential tension"} · ${esc(other.name)}</span>`}).join("");
+ document.getElementById("detail").innerHTML=`
+  <div class="detail-top"><span class="badge">${esc(s.type)}</span><button class="reset" onclick="resetMap()">Clear selection</button></div>
+  <div class="priority">${esc(s.priority)}</div><h2>${esc(s.name)}</h2><p class="intro">${esc(s.role)}</p>
+  ${section("Role in this challenge","<p>"+esc(s.effect)+"</p>")}
+  ${section(s.nature?"Ecological needs & pressures":"Pains",list(s.pains))}
+  ${section(s.nature?"Conditions for flourishing":"Needs",list(s.needs))}
+  ${section(s.nature?"What the system provides":"Gains",list(s.gains))}
+  ${section(s.nature?"Ecological processes":"Motivations","<p>"+esc(s.motivations.join(" "))+"</p>")}
+  ${section(s.nature?"Potential contribution to regeneration":"Contributions",list(s.contributions))}
+  ${section("Tensions & trade-offs",list(s.tensions))}
+  ${section("Who to work with",'<div class="relationships">'+s.collab.map(x=>'<span class="pill">'+esc(x)+'</span>').join("")+"</div>")}
+  ${section("Connected stakeholders",'<div class="relationships">'+rel+"</div>")}
+  <div class="status"><strong>Hypothesis, not fact.</strong> Validate this profile with people who represent this stakeholder. Site conditions, local law, ownership and asset condition are not yet known.</div>`;
+ showPanel(document.getElementById("detail"));
+}
+// when the profile sits below the map (narrow screens), bring it into view
+function showPanel(p){if(window.matchMedia("(max-width:900px)").matches)setTimeout(()=>p.scrollIntoView({behavior:"smooth",block:"start"}),200)}
+function resetMap(){document.querySelectorAll(".node").forEach(n=>n.classList.remove("selected"));document.querySelectorAll(".link").forEach(l=>l.classList.remove("dim"));document.getElementById("detail").innerHTML='<div class="empty"><strong>Start exploring</strong>Choose a stakeholder on the map to understand their role, needs, contributions and relationships.</div>'}
+</script>
+</body></html>
