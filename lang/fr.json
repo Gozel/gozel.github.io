@@ -41,6 +41,7 @@
     "trusted": "Ils nous font confiance",
     "ttheading": "Des idées pour des futurs qui valent la peine d’être construits",
     "ttall": "Toutes les publications",
+    "badge": "Conseil en innovation durable · Strasbourg",
     "title": "Trouvez des opportunités.<br><b>Créez de la valeur partagée.</b>",
     "subtitle": "Transformez les besoins négligés de tout votre écosystème d’affaires en <b>nouveaux produits, services et modèles d’affaires</b>.",
     "more1": "Réserver un entretien découverte",
@@ -796,5 +797,26 @@
     "kindmethod": "Méthode",
     "kindcourse": "Formation",
     "topics": "Parcourir par thème"
+  },
+  "seo": {
+    "_note": "Titres et résumés pour les moteurs de recherche et les aperçus de liens (non affichés sur les pages). « | Shakeri et al. » est ajouté à chaque titre.",
+    "hometitle": "Conseil en innovation durable à Strasbourg",
+    "homedescription": "Nous aidons les organisations à transformer les besoins négligés de leur écosystème d’affaires en nouveaux produits, services et modèles d’affaires.",
+    "consultancytitle": "Conseil en stratégie de durabilité",
+    "innovationtitle": "Ateliers d’innovation et design sprints",
+    "innovationdescription": "Propositions de valeur durables, design sprints et laboratoires de prospective : des ateliers qui transforment les défis de durabilité en idées testées et en nouveaux modèles d’affaires.",
+    "researchtitle": "Recherche centrée sur l’humain pour l’innovation durable",
+    "researchdescription": "Une recherche qui révèle ce dont vos clients et parties prenantes ont besoin et pourquoi ils agissent ainsi, pour concevoir des solutions durables réellement adoptées.",
+    "educationtitle": "Formations et conférences sur la durabilité",
+    "gozeldescription": "Dr Gözel Shakeri est chercheuse et consultante en innovation durable et en interaction humain-machine. Elle aide les organisations à faire de la durabilité une source d’innovation et d’avantage concurrentiel.",
+    "contactdescription": "Contactez Shakeri et al. à Strasbourg : réservez une séance de sparring gratuite de 30 minutes sur l’innovation durable ou un entretien découverte.",
+    "factcheckerdescription": "Un moteur de recherche gratuit parmi les vérificateurs de faits reconnus par l’International Fact-Checking Network.",
+    "scienceenginedescription": "Un moteur de recherche gratuit parmi des sources scientifiques reconnues et évaluées par les pairs.",
+    "alt_hero": "Une équipe plaçant des éoliennes, des panneaux solaires et des arbres miniatures sur un échiquier",
+    "alt_consultancy": "Un outil numérique de la Food Standards Agency qui affiche l’empreinte carbone des aliments",
+    "alt_innovation": "Des participants à un atelier présentant et discutant leurs idées",
+    "alt_research": "Une étagère remplie de livres de recherche",
+    "alt_education": "Un cours avec des étudiants écoutant une présentation",
+    "alt_strategy": "Deux personnes cartographiant des idées avec des post-it sur un mur"
   }
 }

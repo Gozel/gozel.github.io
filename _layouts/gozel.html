@@ -3,7 +3,7 @@
 # Texts come from lang/<lang>.json; edit them there.
 layout: default
 title: gozel.title
-description: gozel.text
+description: seo.gozeldescription
 nav: about
 body_class: no-sidebar
 ---
@@ -17,7 +17,7 @@ body_class: no-sidebar
 								<div class="row">
 									<div class="col-8 col-12-small">
 										<header>
-											<h2 id="gozel-title">{{ t.gozel.title | default: en.gozel.title }}</h2>
+											<h1 class="page-title" id="gozel-title">{{ t.gozel.title | default: en.gozel.title }}</h1>
 										</header>
 
 										<p id="gozel-text">{{ t.gozel.text | default: en.gozel.text }}</p>

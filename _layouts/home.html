@@ -2,9 +2,9 @@
 # Built once per language: see the pages that use this layout (e.g. index.html, fr/index.html).
 # Texts come from lang/<lang>.json; edit them there.
 layout: default
-title: header.title
-title_plain: true
-description: landing.subtitle
+title: seo.hometitle
+description: seo.homedescription
+schema: organization          # adds structured data about Shakeri et al. for search engines (default.html)
 scripts: [think-tank.js]
 ---
 {%- include site/lang-vars.html -%}
@@ -13,6 +13,7 @@ scripts: [think-tank.js]
 					<header>
 						<div class="row">
 							<div class="col-6 col-6-medium col-12-small banner-text">
+								<p class="fh-badge" id="landing-badge">{{ t.landing.badge | default: en.landing.badge }}</p>
 								<h1 id="landing-title">{{ t.landing.title | default: en.landing.title }}</h1>
 								<p id="landing-subtitle">{{ t.landing.subtitle | default: en.landing.subtitle }}</p>
 								<div class="fh-actions">
@@ -21,7 +22,7 @@ scripts: [think-tank.js]
 								</div>
 							</div>
 							<div class="col-6 col-6-medium col-12-small fh-hero-media">
-								<img src="/images/gallery/hero-fresh.jpg" alt="A team placing model wind turbines, solar panels and trees on a chessboard" fetchpriority="high"/>
+								<img src="/images/gallery/hero-fresh.jpg" alt="{{ t.seo.alt_hero | default: en.seo.alt_hero | escape }}" fetchpriority="high"/>
 							</div>
 						</div>
 					</header>
@@ -51,25 +52,25 @@ scripts: [think-tank.js]
 							</div>
 							<div class="fh-grid fh-grid-4">
 								<article class="fh-card fh-card-compact fh-card-pic">
-									<img src="/images/gallery/consultancy.webp" alt="" loading="lazy"/>
+									<img src="/images/gallery/consultancy.webp" alt="{{ t.seo.alt_consultancy | default: en.seo.alt_consultancy | escape }}" loading="lazy"/>
 									<h3 id="waysIcanhelp-subtitle1">{{ t.waysIcanhelp.subtitle1 | default: en.waysIcanhelp.subtitle1 }}</h3>
 									<p id="waysIcanhelp-text1">{{ t.waysIcanhelp.text1 | default: en.waysIcanhelp.text1 }}</p>
 									<a class="fh-more-link" href="{% include site/url.html to='services-consultancy' %}">{{ t.waysIcanhelp.learnmore | default: en.waysIcanhelp.learnmore }} &rarr;</a>
 								</article>
 								<article class="fh-card fh-card-compact fh-card-pic">
-									<img src="/images/gallery/innovation_workshop.webp" alt="" loading="lazy"/>
+									<img src="/images/gallery/innovation_workshop.webp" alt="{{ t.seo.alt_innovation | default: en.seo.alt_innovation | escape }}" loading="lazy"/>
 									<h3 id="waysIcanhelp-subtitle2">{{ t.waysIcanhelp.subtitle2 | default: en.waysIcanhelp.subtitle2 }}</h3>
 									<p id="waysIcanhelp-text2">{{ t.waysIcanhelp.text2 | default: en.waysIcanhelp.text2 }}</p>
 									<a class="fh-more-link" href="{% include site/url.html to='services-innovation' %}">{{ t.waysIcanhelp.learnmore | default: en.waysIcanhelp.learnmore }} &rarr;</a>
 								</article>
 								<article class="fh-card fh-card-compact fh-card-pic">
-									<img src="/images/gallery/research.webp" alt="" loading="lazy"/>
+									<img src="/images/gallery/research.webp" alt="{{ t.seo.alt_research | default: en.seo.alt_research | escape }}" loading="lazy"/>
 									<h3 id="waysIcanhelp-subtitle3">{{ t.waysIcanhelp.subtitle3 | default: en.waysIcanhelp.subtitle3 }}</h3>
 									<p id="waysIcanhelp-text3">{{ t.waysIcanhelp.text3 | default: en.waysIcanhelp.text3 }}</p>
 									<a class="fh-more-link" href="{% include site/url.html to='services-research' %}">{{ t.waysIcanhelp.learnmore | default: en.waysIcanhelp.learnmore }} &rarr;</a>
 								</article>
 								<article class="fh-card fh-card-compact fh-card-pic">
-									<img src="/images/gallery/education_training.webp" alt="" loading="lazy"/>
+									<img src="/images/gallery/education_training.webp" alt="{{ t.seo.alt_education | default: en.seo.alt_education | escape }}" loading="lazy"/>
 									<h3 id="waysIcanhelp-subtitle4">{{ t.waysIcanhelp.subtitle4 | default: en.waysIcanhelp.subtitle4 }}</h3>
 									<p id="waysIcanhelp-text4">{{ t.waysIcanhelp.text4 | default: en.waysIcanhelp.text4 }}</p>
 									<a class="fh-more-link" href="{% include site/url.html to='services-education' %}">{{ t.waysIcanhelp.learnmore | default: en.waysIcanhelp.learnmore }} &rarr;</a>
@@ -143,13 +144,13 @@ scripts: [think-tank.js]
 									</div>
 								</article>
 								<article class="fh-card fh-card-pic fh-story">
-									<img src="/images/gallery/strategy.webp" alt="" loading="lazy"/>
+									<img src="/images/gallery/strategy.webp" alt="{{ t.seo.alt_strategy | default: en.seo.alt_strategy | escape }}" loading="lazy"/>
 									<h3 id="landing-successtitle3">{{ t.landing.successtitle3 | default: en.landing.successtitle3 }}</h3>
 									<p id="landing-successstory3">{{ t.landing.successstory3 | default: en.landing.successstory3 }}</p>
 									<img class="fh-partners" src="/images/clients/04.webp" alt="Hochschule Offenburg, ChallengeEU, Alka-Celić" loading="lazy"/>
 								</article>
 								<article class="fh-card fh-card-pic fh-story">
-									<img src="/images/gallery/consultancy.webp" alt="" loading="lazy"/>
+									<img src="/images/gallery/consultancy.webp" alt="{{ t.seo.alt_consultancy | default: en.seo.alt_consultancy | escape }}" loading="lazy"/>
 									<h3 id="landing-successtitle1">{{ t.landing.successtitle1 | default: en.landing.successtitle1 }}</h3>
 									<p id="landing-successstory1">{{ t.landing.successstory1 | default: en.landing.successstory1 }}</p>
 									<img class="fh-partners" src="/images/clients/01_black.webp" alt="Tesco, WWF, Food Standards Agency, University of Glasgow" loading="lazy"/>

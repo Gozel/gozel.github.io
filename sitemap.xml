@@ -1,0 +1,20 @@
+---
+# List of all pages for search engines, at the same addresses the pages give as their
+# own (canonical), e.g. https://shakeri.eu/approach rather than /approach.html.
+# Pages with "sitemap: false" in their header are left out (e.g. forwarding pages).
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in site.html_pages %}
+{%- unless p.sitemap == false or p.url contains "404" or p.redirect %}
+	<url><loc>{{ site.url }}{{ p.url | replace: ".html", "" | replace: "/index", "/" }}</loc></url>
+{%- endunless %}
+{%- endfor %}
+{%- for d in site.thinktank %}
+{%- unless d.sitemap == false %}
+	<url><loc>{{ site.url }}{{ d.url }}</loc><lastmod>{{ d.date | date_to_xmlschema }}</lastmod></url>
+{%- endunless %}
+{%- endfor %}
+</urlset>

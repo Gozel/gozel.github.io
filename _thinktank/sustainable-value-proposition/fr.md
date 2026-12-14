@@ -17,9 +17,9 @@ Cela coûte cher. Une idée séduisante sur le papier peut bloquer sur un permis
 
 Une **Sustainable Value Proposition** renverse la logique : elle part de toutes les parties dont une entreprise dépend et qu’elle affecte, et ne cherche qu’ensuite une valeur qui fonctionne pour toutes.
 
-## Ma méthodologie
+## Notre méthodologie
 
-J’ai développé une méthodologie pour concevoir des propositions de valeur durables. Elle s’appuie sur l’état de l’art de la recherche sur les propositions de valeur durables et l’innovation des modèles d’affaires, et tient compte des réglementations en vigueur en matière de durabilité. Vous pouvez l’appliquer à vos propres produits et services.
+Nous avons développé une méthodologie pour concevoir des propositions de valeur durables. Elle s’appuie sur l’état de l’art de la recherche sur les propositions de valeur durables et l’innovation des modèles d’affaires, et tient compte des réglementations en vigueur en matière de durabilité. Vous pouvez l’appliquer à vos propres produits et services.
 
 ## Ce qu’elle vous apporte
 
@@ -31,21 +31,21 @@ J’ai développé une méthodologie pour concevoir des propositions de valeur d
 
 Chaque niveau s’appuie sur celui du dessous.
 
-{% include tt/pyramid.html l1name="Niveau 1 : Cartes" l1text="Je réalise des cartes des parties prenantes et des concepts pour votre défi, avec une vérification des principales hypothèses." l2name="Niveau 2 : Diagnostic" l2text="Tout le niveau 1, plus un diagnostic de votre organisation, une revue des recherches les plus récentes et une étude de marché." l3name="Niveau 3 : Atelier" l3text="Tout le niveau 2, plus un atelier avec votre équipe." %}
+{% include tt/pyramid.html l1name="Niveau 1 : Cartes" l1text="Nous réalisons des cartes des parties prenantes et des concepts pour votre défi, avec une vérification des principales hypothèses." l2name="Niveau 2 : Diagnostic" l2text="Tout le niveau 1, plus un diagnostic de votre organisation, une revue des recherches les plus récentes et une étude de marché." l3name="Niveau 3 : Atelier" l3text="Tout le niveau 2, plus un atelier avec votre équipe." %}
 
 ## Exemple de résultat : niveau 1
 
-Voici des exemples des cartes que je réalise pour vous au niveau 1, ici pour une entreprise d’extraction de charbon.
+Voici des exemples des cartes que nous réalisons pour vous au niveau 1, ici pour une entreprise d’extraction de charbon.
 
 ### Étape 1 : Formuler le défi
 
-Avec votre équipe, je formule une question à laquelle vous êtes réellement confrontés, sous la forme *Comment pourrions-nous … ?* Dans notre exemple :
+Avec votre équipe, nous formulons une question à laquelle vous êtes réellement confrontés, sous la forme *Comment pourrions-nous … ?* Dans notre exemple :
 
 > **Comment pourrions-nous** – une entreprise d’extraction de charbon dont les réserves seront épuisées d’ici dix ans – créer une nouvelle source de revenus en réutilisant l’essentiel de nos actifs existants ?
 
 ### Étape 2 : Cartographier l’écosystème des parties prenantes
 
-De qui dépend le défi, et qui touche-t-il ? Je cartographie les personnes, organisations, institutions et systèmes naturels, comme l’eau, les sols et les habitats, sur une même carte interactive. Les lignes indiquent les dépendances, les collaborations et les tensions potentielles.
+De qui dépend le défi, et qui touche-t-il ? Nous cartographions les personnes, organisations, institutions et systèmes naturels, comme l’eau, les sols et les habitats, sur une même carte interactive. Les lignes indiquent les dépendances, les collaborations et les tensions potentielles.
 
 Chaque partie prenante a son profil : son rôle, ses difficultés, ses besoins, ses gains et ses motivations, ce qu’elle pourrait apporter et où se situent les tensions. Les systèmes naturels reçoivent des questions écologiques : quelles pressions ils subissent, ce dont ils ont besoin pour prospérer et ce qu’ils apportent. Sélectionnez une partie prenante pour ouvrir son profil et mettre en évidence ses relations.
 
@@ -53,7 +53,7 @@ Chaque partie prenante a son profil : son rôle, ses difficultés, ses besoins, 
 
 ### Étape 3 : Développer trois concepts gagnant-gagnant
 
-Je développe plusieurs pistes délibérément différentes, chacune avec ses flux de valeur : qui donne quoi, qui reçoit quoi et où circule l’argent. Chaque concept s’accompagne d’un *effet pervers* à surveiller, et un bilan gagnant-gagnant les compare tous au regard de chaque partie prenante.
+Nous développons plusieurs pistes délibérément différentes, chacune avec ses flux de valeur : qui donne quoi, qui reçoit quoi et où circule l’argent. Chaque concept s’accompagne d’un *effet pervers* à surveiller, et un bilan gagnant-gagnant les compare tous au regard de chaque partie prenante.
 
 Pour la mine : un pôle régional de remise à neuf d’équipements, la chaleur et le stockage thermique issus des eaux de mine, et un partenariat de restauration de terrains industriels. Passez de l’un à l’autre, sélectionnez des parties prenantes pour voir ce qu’elles donnent et reçoivent, et comparez les trois dans le bilan gagnant-gagnant sous les cartes.
 

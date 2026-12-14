@@ -18,7 +18,7 @@ form, label, legend, table, caption, tbody,
 tfoot, thead, tr, th, td, article, aside,
 canvas, details, embed, figure, figcaption,
 footer, header, hgroup, menu, nav, output, ruby,
-section, summary, time, mark, audio, video {
+section, summary, time, mark, audio, video, h1.page-title {
 	margin: 0;
 	padding: 0;
 	border: 0;
@@ -142,7 +142,7 @@ input, select, textarea {
 		font-style: italic;
 	}
 
-	h1, h2, h3, h4, h5, h6 {
+	h1, h2, h3, h4, h5, h6, h1.page-title {
 		color: #252122;
 		font-weight: 700;
 	}
@@ -152,7 +152,7 @@ input, select, textarea {
 		text-decoration: none;
 	}
 
-	h2 {
+	h2, h1.page-title {
 		font-size: 1.5em;
 	}
 
@@ -1651,7 +1651,7 @@ input, select, textarea {
 			margin: 0 0 2em 0;
 		}
 
-		.box.post h2 {
+		.box.post h2, .box.post h1.page-title {
 			font-size: 2.5em;
 			letter-spacing: -0.015em;
 			line-height: 1em;
@@ -2453,7 +2453,7 @@ input, select, textarea {
 			max-width: 100%;
 		}
 
-			#banner header h2 {
+			#banner header h2, #banner header h1.page-title {
 				/* color: #d52349; */
 				color: white;
 				/* font-weight: 700; */
@@ -2946,7 +2946,7 @@ input, select, textarea {
 				padding-left: 40px; /* matches the grid gutter */
 			}
 
-			#banner header h2 {
+			#banner header h2, #banner header h1.page-title {
 				font-size: 2em;
 				line-height: 1.25em;
 			}
@@ -3145,7 +3145,7 @@ input, select, textarea {
 				font-size: 11pt;
 			}
 
-			h2, h3, h4, h5, h6 {
+			h2, h3, h4, h5, h6, h1.page-title {
 				font-size: 1.25em;
 			}
 
@@ -3207,7 +3207,7 @@ input, select, textarea {
 					margin: 0 0 1em 0;
 				}
 
-				.box.post h2 {
+				.box.post h2, .box.post h1.page-title {
 					font-size: 1.5em;
 					line-height: 1.5em;
 				}
@@ -3354,7 +3354,7 @@ input, select, textarea {
 					padding: 0.75em;
 				}
 
-					#banner header h2 {
+					#banner header h2, #banner header h1.page-title {
 						font-size: 1.75em;
 						line-height: 1.35em;
 						margin: 0 0 0.25em 0;

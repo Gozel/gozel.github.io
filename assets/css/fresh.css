@@ -28,7 +28,7 @@ body.fresh {
 	line-height: 1.6;
 }
 
-body.fresh h1, body.fresh h2, body.fresh h3, body.fresh h4 {
+body.fresh h1, body.fresh h2, body.fresh h3, body.fresh h4, body.fresh h1.page-title {
 	font-family: var(--fg-display);
 	color: var(--fg-ink);
 	font-weight: 700;
@@ -491,7 +491,20 @@ body.fresh #banner.fh-home-banner {
 		color: #FFFFFF !important;
 	}
 
-/* ---------- Home: statistic card ---------- */
+/* ---------- Home: hero badge and statistic card ---------- */
+
+body.fresh #banner .fh-badge {
+	display: inline-block;
+	margin: 0;
+	color: var(--fg-primary) !important;
+	padding: 6px 14px;
+	border-radius: 999px;
+	background: var(--fg-tint);
+	color: var(--fg-primary);
+	font-size: 14px;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+}
 
 .fh-hero-media {
 	position: relative;
@@ -1515,14 +1528,14 @@ body.fresh #banner {
 		background-size: 22px 22px;
 	}
 
-	body.fresh #banner header h2 {
+	body.fresh #banner header h2, body.fresh #banner header h1.page-title {
 		font-family: var(--fg-display);
 		letter-spacing: -0.025em;
 		line-height: 1.12;
 	}
 
 	body.fresh #banner:not(.contact):not(.resources):not(.design-thinking) header h2,
-	body.fresh #banner:not(.contact):not(.resources):not(.design-thinking) header p {
+	body.fresh #banner:not(.contact):not(.resources):not(.design-thinking) header p, body.fresh #banner:not(.contact):not(.resources):not(.design-thinking) header h1.page-title {
 		color: var(--fg-ink);
 	}
 
@@ -1553,7 +1566,7 @@ body.fresh #banner.design-thinking {
 
 	body.fresh #banner.contact header h2, body.fresh #banner.contact header p,
 	body.fresh #banner.resources header h2, body.fresh #banner.resources header p,
-	body.fresh #banner.design-thinking header h2, body.fresh #banner.design-thinking header p {
+	body.fresh #banner.design-thinking header h2, body.fresh #banner.design-thinking header p, body.fresh #banner.contact header h1.page-title, body.fresh #banner.design-thinking header h1.page-title {
 		color: #FFFFFF;
 	}
 

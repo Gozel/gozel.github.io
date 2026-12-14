@@ -1,0 +1,21 @@
+{%- comment -%}
+	Structured data (schema.org) about Shakeri et al., so search engines can show the business correctly.
+	Used on the home page (schema: organization in _layouts/home.html).
+{%- endcomment -%}
+<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "ProfessionalService",
+	"name": "Shakeri et al.",
+	"url": "{{ site.url }}/",
+	"logo": "{{ site.url }}/images/logo/shakeri_et_al.png",
+	"image": "{{ site.url }}/images/gallery/hero-fresh.jpg",
+	"description": {{ t.seo.homedescription | default: en.seo.homedescription | strip_html | jsonify }},
+	"address": { "@type": "PostalAddress", "addressLocality": "Strasbourg", "addressCountry": "FR" },
+	"areaServed": "Europe",
+	"availableLanguage": ["en", "fr", "de"],
+	"founder": { "@type": "Person", "name": "Gözel Shakeri", "honorificPrefix": "Dr", "url": "{{ site.url }}/gozel" },
+	"knowsAbout": ["Sustainable innovation", "Sustainable value propositions", "Business model innovation", "Design sprints", "Human-centred design", "Human-computer interaction"],
+	"sameAs": ["https://www.linkedin.com/in/g%C3%B6zel-shakeri/"]
+}
+</script>

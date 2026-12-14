@@ -2,7 +2,7 @@
 # Built once per language: see the pages that use this layout (e.g. index.html, fr/index.html).
 # Texts come from lang/<lang>.json; edit them there.
 layout: default
-title: consultancypage.title
+title: seo.consultancytitle
 description: consultancypage.subtitle
 nav: services
 ---
@@ -12,7 +12,7 @@ nav: services
 						<div class="row">
 							<div class="col-6 col-6-medium col-12-small banner-text">
 								<p id="cp-nav">{{ t.consultancypage.nav | default: en.consultancypage.nav }}</p>
-								<h2 id="cp-title">{{ t.consultancypage.title | default: en.consultancypage.title }}</h2>
+								<h1 class="page-title" id="cp-title">{{ t.consultancypage.title | default: en.consultancypage.title }}</h1>
 								<p id="cp-subtitle">{{ t.consultancypage.subtitle | default: en.consultancypage.subtitle }}</p>
 							</div>
 							<div class="col-6 col-6-medium col-12-small">

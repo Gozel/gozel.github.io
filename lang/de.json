@@ -41,6 +41,7 @@
     "trusted": "Die vertrauen uns",
     "ttheading": "Ideen für Zukünfte, die es wert sind, gebaut zu werden",
     "ttall": "Alle Beiträge",
+    "badge": "Beratung für nachhaltige Innovation · Straßburg",
     "title": "Chancen finden.<br><b>Gemeinsamen Wert schaffen.</b>",
     "subtitle": "Verwandeln Sie übersehene Bedürfnisse in Ihrem gesamten Geschäftsökosystem in <b>neue Produkte, Dienstleistungen und Geschäftsmodelle</b>.",
     "more1": "Kostenloses Erstgespräch buchen",
@@ -796,5 +797,26 @@
     "kindmethod": "Methode",
     "kindcourse": "Kurs",
     "topics": "Nach Themen stöbern"
+  },
+  "seo": {
+    "_note": "Titel und Zusammenfassungen für Suchmaschinen und Link-Vorschauen (nicht auf den Seiten selbst sichtbar). „ | Shakeri et al.“ wird an jeden Titel angehängt.",
+    "hometitle": "Beratung für nachhaltige Innovation in Straßburg",
+    "homedescription": "Wir helfen Organisationen, übersehene Bedürfnisse in ihrem Geschäftsökosystem in neue Produkte, Dienstleistungen und Geschäftsmodelle zu verwandeln.",
+    "consultancytitle": "Beratung für Nachhaltigkeitsstrategie",
+    "innovationtitle": "Innovationsworkshops und Design Sprints",
+    "innovationdescription": "Nachhaltige Wertversprechen, Design Sprints und Zukunftslabore: Workshops, die Nachhaltigkeitsherausforderungen in getestete Ideen und neue Geschäftsmodelle verwandeln.",
+    "researchtitle": "Menschzentrierte Forschung für nachhaltige Innovation",
+    "researchdescription": "Forschung, die zeigt, was Ihre Kund:innen und Stakeholder brauchen und warum sie so handeln – für nachhaltige Lösungen, die Menschen wirklich nutzen.",
+    "educationtitle": "Weiterbildung und Keynotes zu Nachhaltigkeit",
+    "gozeldescription": "Dr. Gözel Shakeri ist Forscherin und Beraterin für nachhaltige Innovation und Mensch-Computer-Interaktion. Sie hilft Organisationen, Nachhaltigkeit in Innovation und Wettbewerbsvorteile zu verwandeln.",
+    "contactdescription": "Kontaktieren Sie Shakeri et al. in Straßburg: Buchen Sie eine kostenlose 30-minütige Sparring-Session zu nachhaltiger Innovation oder ein Erstgespräch.",
+    "factcheckerdescription": "Eine kostenlose Suchmaschine über Faktenchecker, die vom International Fact-Checking Network anerkannt sind.",
+    "scienceenginedescription": "Eine kostenlose Suchmaschine über renommierte, begutachtete wissenschaftliche Quellen.",
+    "alt_hero": "Ein Team platziert Modell-Windräder, Solarmodule und Bäume auf einem Schachbrett",
+    "alt_consultancy": "Ein digitales Tool der Food Standards Agency, das den CO₂-Fußabdruck von Lebensmitteln zeigt",
+    "alt_innovation": "Workshop-Teilnehmende präsentieren und diskutieren Ideen",
+    "alt_research": "Ein Bücherregal voller Forschungsliteratur",
+    "alt_education": "Eine Vorlesung mit Studierenden, die einem Vortrag zuhören",
+    "alt_strategy": "Zwei Personen kartieren Ideen mit Haftnotizen an einer Wand"
   }
 }

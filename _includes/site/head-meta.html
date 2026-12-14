@@ -1,8 +1,26 @@
-{%- comment -%} description: "block.key" of the text used as the page summary for search engines and link previews {%- endcomment -%}
+{%- comment -%}
+	Search engines and link previews.
+	description: "block.key" of the page summary; title: the full page title; image: preview picture (path from the site root)
+{%- endcomment -%}
 {%- if include.description -%}
-		{%- assign dparts = include.description | split: "." -%}{%- assign k1 = dparts[0] -%}{%- assign k2 = dparts[1] %}
-		<meta name="description" content="{{ t[k1][k2] | default: en[k1][k2] | strip_html | strip_newlines | escape }}" />
+		{%- assign dparts = include.description | split: "." -%}{%- assign k1 = dparts[0] -%}{%- assign k2 = dparts[1] -%}
+		{%- assign meta_description = t[k1][k2] | default: en[k1][k2] | strip_html | strip_newlines | escape %}
+		<meta name="description" content="{{ meta_description }}" />
 		{%- endif %}
+		{%- comment %} link previews (LinkedIn, WhatsApp, Slack…) {% endcomment %}
+		{%- if lang == "fr" %}{% assign og_locale = "fr_FR" %}{% elsif lang == "de" %}{% assign og_locale = "de_DE" %}{% else %}{% assign og_locale = "en_GB" %}{% endif %}
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Shakeri et al." />
+		<meta property="og:locale" content="{{ og_locale }}" />
+		{%- if include.title %}
+		<meta property="og:title" content="{{ include.title | strip_html | escape }}" />
+		{%- endif %}
+		{%- if meta_description %}
+		<meta property="og:description" content="{{ meta_description }}" />
+		{%- endif %}
+		<meta property="og:url" content="{{ site.url }}{{ page.url | replace: '.html', '' | replace: '/index', '/' }}" />
+		<meta property="og:image" content="{{ site.url }}/{{ include.image | default: 'images/gallery/hero-fresh.jpg' | remove_first: '/' }}" />
+		<meta name="twitter:card" content="summary_large_image" />
 		{%- if site.prerendered contains slug %}
 		<link rel="canonical" href="{{ site.url }}{% if lang == 'en' %}{{ alt_en }}{% elsif lang == 'fr' %}{{ alt_fr }}{% else %}{{ alt_de }}{% endif %}" />
 		<link rel="alternate" hreflang="en" href="{{ site.url }}{{ alt_en }}" />

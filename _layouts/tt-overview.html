@@ -15,7 +15,7 @@ layout: tt-base
 						{%- else %}
 						<div class="col-12 banner-text tt-banner-text">
 						{%- endif %}
-							<h2 id="thinktank-title">{{ t.thinktank.title | default: en.thinktank.title }}</h2>
+							<h1 class="page-title" id="thinktank-title">{{ t.thinktank.title | default: en.thinktank.title }}</h1>
 							<p id="thinktank-intro">{{ t.thinktank.intro | default: en.thinktank.intro }}</p>
 						</div>
 						{%- if page.banner_image %}

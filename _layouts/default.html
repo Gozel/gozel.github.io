@@ -7,6 +7,8 @@
 	  nav:         menu item to highlight: approach, services, about, thinktank, resources or contact
 	  body_class:  "homepage" (default) or "no-sidebar", from the Dopetrope template
 	  scripts:     extra scripts from assets/js/, e.g. [contact-form.js]
+	  og_image:    picture for link previews (LinkedIn, WhatsApp…), path from the site root (default: home page photo)
+	  schema:      organization = structured data about Shakeri et al. for search engines (home page)
 	Dopetrope by HTML5 UP, html5up.net | @ajlkn. Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 {%- endcomment -%}
 {%- include site/lang-vars.html -%}
@@ -19,8 +21,12 @@
 <!DOCTYPE HTML>
 <html lang="{{ lang }}">
 	<head>
-		<title>{{ page_title }}{% unless layout.title_plain %} | Shakeri et al.{% endunless %}</title>
-		{% include site/head-meta.html description=layout.description %}
+		{%- capture full_title %}{{ page_title }}{% unless layout.title_plain %} | Shakeri et al.{% endunless %}{% endcapture %}
+		<title>{{ full_title }}</title>
+		{% include site/head-meta.html description=layout.description title=full_title image=layout.og_image %}
+		{%- if layout.schema == "organization" %}
+		{% include site/schema-organization.html %}
+		{%- endif %}
 		<meta charset="utf-8" />
 		<base href="/" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />

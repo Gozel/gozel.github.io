@@ -2,8 +2,8 @@
 # Built once per language: see the pages that use this layout (e.g. index.html, fr/index.html).
 # Texts come from lang/<lang>.json; edit them there.
 layout: default
-title: innovation.title
-description: innovation.subtitle
+title: seo.innovationtitle
+description: seo.innovationdescription
 nav: services
 ---
 {%- include site/lang-vars.html -%}
@@ -12,7 +12,7 @@ nav: services
 						<div class="row">
 							<div class="col-6 col-6-medium col-12-small banner-text">
 								<p id="innovation-nav">{{ t.innovation.nav | default: en.innovation.nav }}</p>
-								<h2 id="innovation-title">{{ t.innovation.title | default: en.innovation.title }}</h2>
+								<h1 class="page-title" id="innovation-title">{{ t.innovation.title | default: en.innovation.title }}</h1>
 								<p id="innovation-subtitle">{{ t.innovation.subtitle | default: en.innovation.subtitle }}</p>
 							</div>
 							<div class="col-6 col-6-medium col-12-small">

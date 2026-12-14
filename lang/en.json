@@ -41,6 +41,7 @@
     "trusted": "Trusted by",
     "ttheading": "Ideas for futures worth building",
     "ttall": "All pieces",
+    "badge": "Sustainable innovation consultancy · Strasbourg",
     "title": "Find opportunities.<br><b>Create shared value.</b>",
     "subtitle": "Turn overlooked needs across your business ecosystem into <b>new products, services and business models</b>.",
     "more1": "Book a Discovery Call",
@@ -796,5 +797,27 @@
     "kindmethod": "Method",
     "kindcourse": "Course",
     "topics": "Browse by topic"
+  },
+  "seo": {
+    "_note": "Titles and summaries for search engines and link previews (not shown on the pages themselves). \" | Shakeri et al.\" is added to each title.",
+    "hometitle": "Sustainable Innovation Consultancy in Strasbourg",
+    "homedescription": "We help organisations turn overlooked needs across their business ecosystem into new products, services and business models.",
+    "consultancytitle": "Sustainability Strategy Consultancy",
+    "innovationtitle": "Innovation Workshops & Design Sprints",
+    "innovationdescription": "Sustainable value propositions, design sprints and futures labs: workshops that turn sustainability challenges into tested ideas and new business models.",
+    "researchtitle": "Human-Centred Research for Sustainable Innovation",
+    "researchdescription": "Research that uncovers what your customers and stakeholders need and why they act as they do, so you build sustainable solutions people actually adopt.",
+    "educationtitle": "Sustainability Training & Keynotes",
+    "gozeldescription": "Dr Gözel Shakeri is a researcher and consultant in sustainable innovation and human-computer interaction. She helps organisations turn sustainability into innovation and competitive advantage.",
+    "contactdescription": "Contact Shakeri et al. in Strasbourg: book a free 30-minute sustainable innovation sparring session or a discovery call.",
+    "factcheckerdescription": "A free search engine across fact-checkers approved by the International Fact-Checking Network.",
+    "scienceenginedescription": "A free search engine across renowned, peer-reviewed scientific sources.",
+    "teamdescription": "The team behind Envirofy, the browser extension that helps shoppers choose more sustainable food.",
+    "alt_hero": "A team placing model wind turbines, solar panels and trees on a chessboard",
+    "alt_consultancy": "A digital tool from the Food Standards Agency that shows the carbon footprint of food",
+    "alt_innovation": "Workshop participants presenting and discussing ideas",
+    "alt_research": "A bookshelf full of research books",
+    "alt_education": "A lecture with students listening to a talk",
+    "alt_strategy": "Two people mapping ideas with sticky notes on a wall"
   }
 }
